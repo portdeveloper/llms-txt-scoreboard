@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-30T19:53:46.450Z",
+  "scannedAt": "2026-12-07T20:26:07.877Z",
   "sample": null,
   "results": [
     {
@@ -18,7 +18,7 @@
         "https://orm.drizzle.team/docs/pg/v0-v1-changes (http-404)"
       ],
       "warnings": 15,
-      "ms": 8032
+      "ms": 8791
     },
     {
       "site": "https://cog.run",
@@ -36,7 +36,7 @@
         "https://cog.run/docs/notebooks.md (http-404)"
       ],
       "warnings": 221,
-      "ms": 2346
+      "ms": 1781
     },
     {
       "site": "https://mastra.ai",
@@ -45,8 +45,8 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 827,
-      "checked": 827,
+      "totalLinks": 835,
+      "checked": 835,
       "deadCount": 25,
       "failureSamples": [
         "https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md (http-404)",
@@ -54,7 +54,7 @@
         "https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md (http-404)"
       ],
       "warnings": 15,
-      "ms": 19584
+      "ms": 15220
     },
     {
       "site": "https://verdaccio.org",
@@ -72,7 +72,7 @@
         "https://www.verdaccio.org/docs/auth (http-404)"
       ],
       "warnings": 2,
-      "ms": 1450
+      "ms": 756
     },
     {
       "site": "https://console.groq.com",
@@ -90,7 +90,25 @@
         "https://console.groq.com/docs/coding-with-groq/more-tools (http-404)"
       ],
       "warnings": 1,
-      "ms": 4353
+      "ms": 3824
+    },
+    {
+      "site": "https://docs.crewai.com",
+      "host": "docs.crewai.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 815,
+      "checked": 815,
+      "deadCount": 8,
+      "failureSamples": [
+        "https://docs.crewai.com/_llms/en/v1-12-1.txt (http-404)",
+        "https://docs.crewai.com/_llms/en/v1-15-40/documentation.txt (fetch-error: This operation was aborted)",
+        "https://docs.crewai.com/_llms/en/v1-15-30/documentation.txt (fetch-error: This operation was aborted)"
+      ],
+      "warnings": 344,
+      "ms": 314771
     },
     {
       "site": "https://bun.sh",
@@ -108,7 +126,7 @@
         "https://bun.com/docs/bundler/index.md (http-404)"
       ],
       "warnings": 321,
-      "ms": 5721
+      "ms": 6357
     },
     {
       "site": "https://clerk.com",
@@ -117,15 +135,52 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 49,
-      "checked": 49,
-      "deadCount": 2,
+      "totalLinks": 53,
+      "checked": 53,
+      "deadCount": 3,
       "failureSamples": [
         "https://github.com/clerk/clerk-sdk-csharp/blob/main/README.md (md-url-serves-html)",
+        "https://github.com/clerk/javascript/blob/main/packages/hono/README.md (md-url-serves-html)",
         "https://github.com/clerk/clerk-sdk-python/blob/main/README.md (md-url-serves-html)"
       ],
-      "warnings": 6,
-      "ms": 3453
+      "warnings": 7,
+      "ms": 2279
+    },
+    {
+      "site": "https://docs.apify.com",
+      "host": "docs.apify.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 142,
+      "checked": 142,
+      "deadCount": 3,
+      "failureSamples": [
+        "https://docs.apify.com/api/client/js/docs/concepts/usage-patterns.md (http-404)",
+        "https://docs.apify.com/api/client/js/docs/concepts/convenience-functions.md (http-404)",
+        "https://docs.apify.com/api/client/js/docs/guides/examples.md (http-404)"
+      ],
+      "warnings": 10,
+      "ms": 1164
+    },
+    {
+      "site": "https://vuejs.org",
+      "host": "vuejs.org",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 94,
+      "checked": 94,
+      "deadCount": 3,
+      "failureSamples": [
+        "https://vuejs.org/guide/quick-start.md (fetch-error: fetch failed)",
+        "https://vuejs.org/api.md (near-empty-body (20 bytes))",
+        "https://vuejs.org/tutorial.md (near-empty-body (25 bytes))"
+      ],
+      "warnings": 94,
+      "ms": 10539
     },
     {
       "site": "https://clickhouse.com",
@@ -142,7 +197,7 @@
         "https://clickhouse.com/docs/mcp (http-406)"
       ],
       "warnings": 8,
-      "ms": 4885
+      "ms": 5445
     },
     {
       "site": "https://cursor.com",
@@ -151,15 +206,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 561,
-      "checked": 561,
+      "totalLinks": 579,
+      "checked": 579,
       "deadCount": 2,
       "failureSamples": [
         "https://docs.grok.com/api/mcp (http-406)",
         "https://docs.grok.com/llms-full.txt (fetch-error: This operation was aborted)"
       ],
       "warnings": 1,
-      "ms": 39488
+      "ms": 74082
     },
     {
       "site": "https://docs.pinecone.io",
@@ -168,15 +223,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 191,
-      "checked": 191,
+      "totalLinks": 192,
+      "checked": 192,
       "deadCount": 2,
       "failureSamples": [
         "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)",
         "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md (md-url-serves-html)"
       ],
       "warnings": 51,
-      "ms": 4088
+      "ms": 9234
     },
     {
       "site": "https://docs.together.ai",
@@ -185,15 +240,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 430,
-      "checked": 430,
+      "totalLinks": 432,
+      "checked": 432,
       "deadCount": 2,
       "failureSamples": [
         "https://docs.together.ai/python-library.md (md-url-serves-html)",
         "https://docs.together.ai/typescript-library.md (md-url-serves-html)"
       ],
       "warnings": 3,
-      "ms": 27285
+      "ms": 8800
     },
     {
       "site": "https://langchain-ai.github.io/langgraph",
@@ -210,7 +265,7 @@
         "https://docs.langchain.com/oss/python/langgraph/changelog-py.md (md-url-serves-html)"
       ],
       "warnings": 43,
-      "ms": 1809
+      "ms": 1802
     },
     {
       "site": "https://mintlify.com/docs",
@@ -219,15 +274,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 115,
-      "checked": 115,
+      "totalLinks": 98,
+      "checked": 98,
       "deadCount": 2,
       "failureSamples": [
         "mailto:sales@mintlify.com (fetch-error: fetch failed)",
         "mailto:sales@mintlify.com (fetch-error: fetch failed)"
       ],
-      "warnings": 32,
-      "ms": 9282
+      "warnings": 16,
+      "ms": 6356
     },
     {
       "site": "https://nuxt.com",
@@ -244,7 +299,41 @@
         "https://nuxt.com/raw/docs/guide/ai/mcp.md (http-404)"
       ],
       "warnings": 0,
-      "ms": 7825
+      "ms": 5313
+    },
+    {
+      "site": "https://openrouter.ai",
+      "host": "openrouter.ai",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 52,
+      "checked": 52,
+      "deadCount": 2,
+      "failureSamples": [
+        "https://openrouter.ai/docs/mcp (http-405)",
+        "https://openrouter.ai/api/v1/benchmarks (http-401)"
+      ],
+      "warnings": 3,
+      "ms": 1352
+    },
+    {
+      "site": "https://supabase.com",
+      "host": "supabase.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 701,
+      "checked": 701,
+      "deadCount": 2,
+      "failureSamples": [
+        "https://supabase.com/docs/guides/getting-started/features.md (http-404)",
+        "https://mcp.supabase.com/mcp (http-401)"
+      ],
+      "warnings": 2,
+      "ms": 17252
     },
     {
       "site": "https://vercel.com",
@@ -261,24 +350,7 @@
         "https://vercel.com/docs/llms-full.txt (fetch-error: This operation was aborted)"
       ],
       "warnings": 23,
-      "ms": 18126
-    },
-    {
-      "site": "https://vuejs.org",
-      "host": "vuejs.org",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 94,
-      "checked": 94,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://vuejs.org/api.md (near-empty-body (20 bytes))",
-        "https://vuejs.org/tutorial.md (near-empty-body (25 bytes))"
-      ],
-      "warnings": 94,
-      "ms": 2553
+      "ms": 16799
     },
     {
       "site": "https://wagmi.sh",
@@ -295,23 +367,7 @@
         "https://wagmi.sh/react/guides/testing.md (near-empty-body (47 bytes))"
       ],
       "warnings": 559,
-      "ms": 7778
-    },
-    {
-      "site": "https://docs.crewai.com",
-      "host": "docs.crewai.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 779,
-      "checked": 779,
-      "deadCount": 1,
-      "failureSamples": [
-        "https://docs.crewai.com/_llms/ko/v1-15-43.txt (fetch-error: This operation was aborted)"
-      ],
-      "warnings": 329,
-      "ms": 287845
+      "ms": 3011
     },
     {
       "site": "https://docs.temporal.io",
@@ -327,23 +383,7 @@
         "https://temporal.mcp.kapa.ai (http-405)"
       ],
       "warnings": 6,
-      "ms": 2634
-    },
-    {
-      "site": "https://openrouter.ai",
-      "host": "openrouter.ai",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 52,
-      "checked": 52,
-      "deadCount": 1,
-      "failureSamples": [
-        "https://openrouter.ai/api/v1/benchmarks (http-401)"
-      ],
-      "warnings": 3,
-      "ms": 1910
+      "ms": 1916
     },
     {
       "site": "https://qdrant.tech",
@@ -352,14 +392,14 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 83,
-      "checked": 83,
+      "totalLinks": 86,
+      "checked": 86,
       "deadCount": 1,
       "failureSamples": [
         "https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)"
       ],
-      "warnings": 2,
-      "ms": 2536
+      "warnings": 5,
+      "ms": 2369
     },
     {
       "site": "https://resend.com",
@@ -375,23 +415,7 @@
         "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)"
       ],
       "warnings": 21,
-      "ms": 3224
-    },
-    {
-      "site": "https://supabase.com",
-      "host": "supabase.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 44,
-      "checked": 44,
-      "deadCount": 1,
-      "failureSamples": [
-        "https://mcp.supabase.com/mcp (http-401)"
-      ],
-      "warnings": 1,
-      "ms": 2682
+      "ms": 2159
     },
     {
       "site": "https://viem.sh",
@@ -400,14 +424,30 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 675,
-      "checked": 675,
+      "totalLinks": 678,
+      "checked": 678,
       "deadCount": 1,
       "failureSamples": [
         "https://viem.sh/index (http-404)"
       ],
-      "warnings": 676,
-      "ms": 25794
+      "warnings": 679,
+      "ms": 15224
+    },
+    {
+      "site": "https://www.assemblyai.com",
+      "host": "www.assemblyai.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 35,
+      "checked": 35,
+      "deadCount": 1,
+      "failureSamples": [
+        "https://www.assemblyai.com/llms/models-previous-generation.md (http-404)"
+      ],
+      "warnings": 3,
+      "ms": 935
     },
     {
       "site": "https://ai-sdk.dev",
@@ -436,8 +476,8 @@
       "checked": 40,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 53,
-      "ms": 1801
+      "warnings": 54,
+      "ms": 1006
     },
     {
       "site": "https://deepgram.com",
@@ -451,7 +491,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 60,
-      "ms": 3325
+      "ms": 2307
     },
     {
       "site": "https://developers.cloudflare.com",
@@ -465,7 +505,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1447
+      "ms": 616
     },
     {
       "site": "https://developers.raycast.com",
@@ -479,7 +519,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 3850
+      "ms": 3664
     },
     {
       "site": "https://docs.anthropic.com",
@@ -488,26 +528,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 971,
-      "checked": 971,
+      "totalLinks": 999,
+      "checked": 999,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 218,
-      "ms": 23211
-    },
-    {
-      "site": "https://docs.apify.com",
-      "host": "docs.apify.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 142,
-      "checked": 142,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 10,
-      "ms": 1981
+      "warnings": 223,
+      "ms": 13736
     },
     {
       "site": "https://docs.datadoghq.com",
@@ -516,12 +542,12 @@
       "note": "two nested one-link index llms.txt files excluded: valid but tiny, tripped the near-empty check",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 78,
-      "checked": 78,
+      "totalLinks": 77,
+      "checked": 77,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1586
+      "ms": 992
     },
     {
       "site": "https://docs.docker.com",
@@ -535,7 +561,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 1006
+      "ms": 628
     },
     {
       "site": "https://docs.expo.dev",
@@ -549,7 +575,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 3,
-      "ms": 6706
+      "ms": 9479
     },
     {
       "site": "https://docs.github.com",
@@ -563,7 +589,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 3372
+      "ms": 3512
     },
     {
       "site": "https://docs.litellm.ai",
@@ -572,12 +598,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 568,
-      "checked": 568,
+      "totalLinks": 579,
+      "checked": 579,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 17,
-      "ms": 7257
+      "ms": 3904
     },
     {
       "site": "https://docs.livekit.io",
@@ -591,7 +617,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 4810
+      "ms": 4145
     },
     {
       "site": "https://docs.mistral.ai",
@@ -600,12 +626,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 584,
-      "checked": 584,
+      "totalLinks": 591,
+      "checked": 591,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 584,
-      "ms": 14758
+      "warnings": 591,
+      "ms": 12122
     },
     {
       "site": "https://docs.perplexity.ai",
@@ -614,12 +640,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 217,
-      "checked": 217,
+      "totalLinks": 219,
+      "checked": 219,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 8,
-      "ms": 19564
+      "ms": 2882
     },
     {
       "site": "https://docs.pydantic.dev",
@@ -633,7 +659,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 2573
+      "ms": 988
     },
     {
       "site": "https://docs.railway.com",
@@ -642,12 +668,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 431,
-      "checked": 431,
+      "totalLinks": 433,
+      "checked": 433,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 5336
+      "ms": 6917
     },
     {
       "site": "https://docs.stripe.com",
@@ -661,7 +687,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 19,
-      "ms": 15528
+      "ms": 12341
     },
     {
       "site": "https://elevenlabs.io/docs",
@@ -675,7 +701,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 6429
+      "ms": 4905
     },
     {
       "site": "https://grafana.com/docs",
@@ -689,7 +715,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 8,
-      "ms": 2047
+      "ms": 1649
     },
     {
       "site": "https://hono.dev",
@@ -703,7 +729,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 1777
+      "ms": 979
     },
     {
       "site": "https://jazz.tools",
@@ -712,12 +738,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 67,
-      "checked": 67,
+      "totalLinks": 68,
+      "checked": 68,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 2203
+      "ms": 1645
     },
     {
       "site": "https://modelcontextprotocol.io",
@@ -731,7 +757,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 12216
+      "ms": 4428
     },
     {
       "site": "https://neon.tech",
@@ -740,12 +766,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 198,
-      "checked": 198,
+      "totalLinks": 200,
+      "checked": 200,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 30,
-      "ms": 4646
+      "warnings": 31,
+      "ms": 3401
     },
     {
       "site": "https://nextjs.org",
@@ -754,12 +780,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 54,
-      "checked": 54,
+      "totalLinks": 57,
+      "checked": 57,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 47,
-      "ms": 1088
+      "warnings": 50,
+      "ms": 940
     },
     {
       "site": "https://payloadcms.com",
@@ -773,7 +799,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 2609
+      "ms": 2863
     },
     {
       "site": "https://posthog.com",
@@ -782,12 +808,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 79,
-      "checked": 79,
+      "totalLinks": 82,
+      "checked": 82,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 67,
-      "ms": 2249
+      "warnings": 70,
+      "ms": 2131
     },
     {
       "site": "https://react.dev",
@@ -801,7 +827,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 3362
+      "ms": 3924
     },
     {
       "site": "https://remix.run",
@@ -815,7 +841,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 5,
-      "ms": 841
+      "ms": 747
     },
     {
       "site": "https://svelte.dev",
@@ -829,7 +855,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 1325
+      "ms": 212
     },
     {
       "site": "https://tanstack.com",
@@ -838,12 +864,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 39,
-      "checked": 39,
+      "totalLinks": 40,
+      "checked": 40,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 25,
-      "ms": 2694
+      "ms": 2293
     },
     {
       "site": "https://trpc.io",
@@ -857,7 +883,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1599
+      "ms": 1185
     },
     {
       "site": "https://turbo.build",
@@ -871,7 +897,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 112,
-      "ms": 3316
+      "ms": 2281
     },
     {
       "site": "https://upstash.com",
@@ -885,7 +911,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 11,
-      "ms": 953
+      "ms": 841
     },
     {
       "site": "https://vite.dev",
@@ -899,7 +925,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 44,
-      "ms": 1019
+      "ms": 1021
     },
     {
       "site": "https://weaviate.io",
@@ -913,21 +939,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 35,
-      "ms": 1376
-    },
-    {
-      "site": "https://www.assemblyai.com",
-      "host": "www.assemblyai.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 34,
-      "checked": 34,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 3,
-      "ms": 1448
+      "ms": 881
     },
     {
       "site": "https://www.prisma.io/docs",
@@ -941,7 +953,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1248
+      "ms": 1375
     },
     {
       "site": "https://www.sanity.io",
@@ -955,7 +967,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 19780
+      "ms": 11619
     },
     {
       "site": "https://zod.dev",
@@ -969,7 +981,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 6095
+      "ms": 7616
     },
     {
       "site": "https://biomejs.dev",
@@ -985,7 +997,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 321
+      "ms": 78
     },
     {
       "site": "https://docs.astro.build",
@@ -1001,7 +1013,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 143
+      "ms": 76
     },
     {
       "site": "https://docs.npmjs.com",
@@ -1017,7 +1029,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 152
+      "ms": 79
     },
     {
       "site": "https://effect.website",
@@ -1033,7 +1045,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 225
+      "ms": 444
     },
     {
       "site": "https://fastapi.tiangolo.com",
@@ -1049,7 +1061,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 147
+      "ms": 113
     },
     {
       "site": "https://kubernetes.io",
@@ -1065,7 +1077,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 131
+      "ms": 73
     },
     {
       "site": "https://redis.io/docs",
@@ -1081,7 +1093,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 413
+      "ms": 186
     },
     {
       "site": "https://strapi.io",
@@ -1097,7 +1109,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 182
+      "ms": 104
     },
     {
       "site": "https://tailwindcss.com",
@@ -1113,7 +1125,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 302
+      "ms": 468
     },
     {
       "site": "https://typescript-eslint.io",
@@ -1129,7 +1141,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 234
+      "ms": 44
     }
   ]
 }
