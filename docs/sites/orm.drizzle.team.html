@@ -104,6 +104,26 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 
 
 
+<h2>Prevent regressions in CI</h2>
+<p class="sub">Drop <a href="https://github.com/portdeveloper/llms-txt-check-action">llms-txt-check-action</a> into GitHub Actions (post-deploy, weekly cron, or offline pre-deploy with <code>dir: ./dist</code>):</p>
+<div class="actions">
+  <button class="btn" id="copy-ci" type="button">Copy workflow YAML</button>
+  <span id="copy-ci-status" class="note"></span>
+</div>
+<pre><code># .github/workflows/llms-txt.yml
+on:
+  schedule:
+    - cron: &quot;0 8 * * 1&quot;
+  workflow_dispatch:
+
+jobs:
+  llms-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: portdeveloper/llms-txt-check-action@v1
+        with:
+          url: https://orm.drizzle.team</code></pre>
+
 <footer>
   <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
   Badge JSON: <code><a href="../badges/orm.drizzle.team.json">badges/orm.drizzle.team.json</a></code> &middot;
@@ -111,6 +131,12 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 </footer>
 
 <script>
+const CI_YAML = "# .github/workflows/llms-txt.yml\non:\n  schedule:\n    - cron: \"0 8 * * 1\"\n  workflow_dispatch:\n\njobs:\n  llms-txt:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: portdeveloper/llms-txt-check-action@v1\n        with:\n          url: https://orm.drizzle.team";
+document.getElementById("copy-ci").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(CI_YAML);
+  document.getElementById("copy-ci-status").textContent = "Copied!";
+  setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
+});
 const MD_REPORT = "Hi! Running an automated health check against `https://orm.drizzle.team/llms.txt` on 2026-12-28 turned up **2 broken links** (out of 471 checked):\n\n- `https://orm.drizzle.team/docs/gotchas.md` (line 81) — `near-empty-body (77 bytes)`\n- `https://orm.drizzle.team/docs/mssql/query-utils.md` (line 284) — `near-empty-body (58 bytes)`\n\n### Repro\n```bash\nnpx llms-txt-check https://orm.drizzle.team\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/orm.drizzle.team.html";
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);

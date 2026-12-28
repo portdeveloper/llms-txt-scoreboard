@@ -283,6 +283,26 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
   </tbody>
 </table></div>
 
+<h2>Prevent regressions in CI</h2>
+<p class="sub">Drop <a href="https://github.com/portdeveloper/llms-txt-check-action">llms-txt-check-action</a> into GitHub Actions (post-deploy, weekly cron, or offline pre-deploy with <code>dir: ./dist</code>):</p>
+<div class="actions">
+  <button class="btn" id="copy-ci" type="button">Copy workflow YAML</button>
+  <span id="copy-ci-status" class="note"></span>
+</div>
+<pre><code># .github/workflows/llms-txt.yml
+on:
+  schedule:
+    - cron: &quot;0 8 * * 1&quot;
+  workflow_dispatch:
+
+jobs:
+  llms-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: portdeveloper/llms-txt-check-action@v1
+        with:
+          url: https://cog.run</code></pre>
+
 <footer>
   <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
   Badge JSON: <code><a href="../badges/cog.run.json">badges/cog.run.json</a></code> &middot;
@@ -290,6 +310,12 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 </footer>
 
 <script>
+const CI_YAML = "# .github/workflows/llms-txt.yml\non:\n  schedule:\n    - cron: \"0 8 * * 1\"\n  workflow_dispatch:\n\njobs:\n  llms-txt:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: portdeveloper/llms-txt-check-action@v1\n        with:\n          url: https://cog.run";
+document.getElementById("copy-ci").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(CI_YAML);
+  document.getElementById("copy-ci-status").textContent = "Copied!";
+  setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
+});
 const MD_REPORT = "Hi! Running an automated health check against `https://cog.run/llms.txt` on 2026-12-28 turned up **30 broken links** (out of 97 checked):\n\n- `https://cog.run/docs/getting-started.md` (line 226) — `http-404`\n- `https://cog.run/docs/getting-started-own-model.md` (line 227) — `http-404`\n- `https://cog.run/docs/notebooks.md` (line 228) — `http-404`\n- `https://cog.run/docs/wsl2/wsl2.md` (line 229) — `http-404`\n- `https://cog.run/docs/examples.md` (line 230) — `http-404`\n- `https://cog.run/docs/deploy.md` (line 231) — `http-404`\n- `https://cog.run/docs/yaml.md` (line 232) — `http-404`\n- `https://cog.run/docs/python.md` (line 233) — `http-404`\n- `https://cog.run/docs/training.md` (line 234) — `http-404`\n- `https://cog.run/docs/http.md` (line 235) — `http-404`\n- `https://cog.run/cli.md#cog-build` → `https://cog.run/cli.md` (line 272) — `http-404`\n- `https://cog.run/cli.md#cog-push` → `https://cog.run/cli.md` (line 273) — `http-404`\n- `https://cog.run/cli.md#cog-run` → `https://cog.run/cli.md` (line 274) — `http-404`\n- `https://cog.run/cli.md#cog-serve` → `https://cog.run/cli.md` (line 275) — `http-404`\n- `https://cog.run/cli.md#cog-exec` → `https://cog.run/cli.md` (line 276) — `http-404`\n- `https://cog.run/http.md` (line 1022) — `http-404`\n- `https://cog.run/private-package-registry.md` (line 1023) — `http-404`\n- `https://cog.run/yaml.md` (line 1024) — `http-404`\n- `https://cog.run/yaml.md` (line 1411) — `http-404`\n- `https://cog.run/python.md` (line 1412) — `http-404`\n- `https://cog.run/deploy.md` (line 1555) — `http-404`\n- `https://cog.run/yaml.md` (line 1556) — `http-404`\n- `https://cog.run/python.md` (line 1557) — `http-404`\n- `https://cog.run/examples.md` (line 1566) — `http-404`\n- `https://cog.run/getting-started-own-model.md` (line 1791) — `http-404`\n- `https://cog.run/deploy.md` (line 1792) — `http-404`\n- `https://cog.run/yaml.md` (line 1793) — `http-404`\n- `https://cog.run/python.md` (line 1794) — `http-404`\n- `https://cog.run/training.md` (line 2227) — `http-404`\n- `https://cog.run/python.md` (line 2237) — `http-404`\n\n### Repro\n```bash\nnpx llms-txt-check https://cog.run\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/cog.run.html";
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);

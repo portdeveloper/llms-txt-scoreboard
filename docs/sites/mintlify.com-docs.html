@@ -85,12 +85,40 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 
 
 
+<h2>Prevent regressions in CI</h2>
+<p class="sub">Drop <a href="https://github.com/portdeveloper/llms-txt-check-action">llms-txt-check-action</a> into GitHub Actions (post-deploy, weekly cron, or offline pre-deploy with <code>dir: ./dist</code>):</p>
+<div class="actions">
+  <button class="btn" id="copy-ci" type="button">Copy workflow YAML</button>
+  <span id="copy-ci-status" class="note"></span>
+</div>
+<pre><code># .github/workflows/llms-txt.yml
+on:
+  schedule:
+    - cron: &quot;0 8 * * 1&quot;
+  workflow_dispatch:
+
+jobs:
+  llms-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: portdeveloper/llms-txt-check-action@v1
+        with:
+          url: https://mintlify.com/docs</code></pre>
+
 <footer>
   <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
   Badge JSON: <code><a href="../badges/mintlify.com-docs.json">badges/mintlify.com-docs.json</a></code> &middot;
   Built by <a href="https://portdeveloper.github.io/">port</a>.</p>
 </footer>
 
+<script>
+const CI_YAML = "# .github/workflows/llms-txt.yml\non:\n  schedule:\n    - cron: \"0 8 * * 1\"\n  workflow_dispatch:\n\njobs:\n  llms-txt:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: portdeveloper/llms-txt-check-action@v1\n        with:\n          url: https://mintlify.com/docs";
+document.getElementById("copy-ci").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(CI_YAML);
+  document.getElementById("copy-ci-status").textContent = "Copied!";
+  setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
+});
 
+</script>
 </body>
 </html>

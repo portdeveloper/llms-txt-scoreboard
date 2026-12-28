@@ -1,6 +1,12 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from "node:fs";
 
 const { scannedAt, results } = JSON.parse(readFileSync("data/results.json", "utf-8"));
+const sitesConfig = JSON.parse(readFileSync("sites.json", "utf-8")).map((entry) =>
+  typeof entry === "string"
+    ? { url: entry, ignore: [], note: "" }
+    : { ignore: [], note: "", ...entry }
+);
+const siteIgnores = new Map(sitesConfig.map((s) => [s.url, s.ignore]));
 const fixes = existsSync("fixes.json")
   ? JSON.parse(readFileSync("fixes.json", "utf-8"))
   : [];
@@ -150,6 +156,24 @@ for (const r of results) {
   const transient = r.transientFailures || [];
   const mdReport = buildIssueMarkdown(r, scanDate);
   const reportSlug = slug(r.host);
+  const ignores = siteIgnores.get(r.site) || [];
+  const ignoreBlock =
+    ignores.length > 0
+      ? `\n          ignore: |\n${ignores.map((p) => `            ${p}`).join("\n")}`
+      : "";
+  const ciYaml = `# .github/workflows/llms-txt.yml
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+jobs:
+  llms-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: portdeveloper/llms-txt-check-action@v1
+        with:
+          url: ${r.site}${ignoreBlock}`;
 
   const failureRows = failures
     .map((f) => {
@@ -241,24 +265,38 @@ ${failureRows}
 
 ${transientSection}
 
+<h2>Prevent regressions in CI</h2>
+<p class="sub">Drop <a href="https://github.com/portdeveloper/llms-txt-check-action">llms-txt-check-action</a> into GitHub Actions (post-deploy, weekly cron, or offline pre-deploy with <code>dir: ./dist</code>):</p>
+<div class="actions">
+  <button class="btn" id="copy-ci" type="button">Copy workflow YAML</button>
+  <span id="copy-ci-status" class="note"></span>
+</div>
+<pre><code>${esc(ciYaml)}</code></pre>
+
 <footer>
   <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
   Badge JSON: <code><a href="../badges/${esc(reportSlug)}.json">badges/${esc(reportSlug)}.json</a></code> &middot;
   Built by <a href="https://portdeveloper.github.io/">port</a>.</p>
 </footer>
 
+<script>
+const CI_YAML = ${JSON.stringify(ciYaml)};
+document.getElementById("copy-ci").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(CI_YAML);
+  document.getElementById("copy-ci-status").textContent = "Copied!";
+  setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
+});
 ${
   failures.length > 0
-    ? `<script>
-const MD_REPORT = ${JSON.stringify(mdReport)};
+    ? `const MD_REPORT = ${JSON.stringify(mdReport)};
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);
   document.getElementById("copy-status").textContent = "Copied!";
   setTimeout(() => { document.getElementById("copy-status").textContent = ""; }, 2000);
-});
-</script>`
+});`
     : ""
 }
+</script>
 </body>
 </html>`;
 
