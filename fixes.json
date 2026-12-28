@@ -1,5 +1,33 @@
 [
   {
+    "site": "cog.run",
+    "date": "2026-12-28",
+    "summary": "PR rewriting 30 relative .md links in docs/llms.txt to canonical cog.run URLs",
+    "url": "https://github.com/replicate/cog/pull/3239",
+    "outcome": "PR open"
+  },
+  {
+    "site": "vuejs.org",
+    "date": "2026-12-28",
+    "summary": "PR excluding component-only api/index.md and tutorial/index.md stubs from llms.txt",
+    "url": "https://github.com/vuejs/docs/pull/3531",
+    "outcome": "PR open"
+  },
+  {
+    "site": "supabase.com",
+    "date": "2026-12-28",
+    "summary": "Reported getting-started/features.md redirecting to /features.md (404)",
+    "url": "https://github.com/supabase/supabase/issues/56006",
+    "outcome": "Issue open"
+  },
+  {
+    "site": "viem.sh",
+    "date": "2026-12-28",
+    "summary": "Reported /index link in llms.txt returning 404",
+    "url": "https://github.com/wevm/viem/issues/6055",
+    "outcome": "Issue open"
+  },
+  {
     "site": "docs.github.com",
     "date": "2026-08-11",
     "summary": "Reported 3 bare parameterized API endpoints in llms.txt returning 400 as linked",
