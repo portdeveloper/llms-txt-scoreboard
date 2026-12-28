@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21T16:31:10.309Z",
+  "scannedAt": "2026-12-28T17:24:34.943Z",
   "sample": null,
   "results": [
     {
@@ -11,14 +11,14 @@
       "sourceProblems": [],
       "totalLinks": 488,
       "checked": 488,
-      "deadCount": 58,
+      "deadCount": 62,
       "failureSamples": [
-        "https://docs.stripe.com/payments/subscriptions.md (http-429)",
-        "https://docs.stripe.com/payments/during-payment/charge-shipping.md (http-429)",
-        "https://docs.stripe.com/payments/checkout/taxes.md (http-429)"
+        "https://docs.stripe.com/payments/checkout/adjustable-quantity.md (http-429)",
+        "https://docs.stripe.com/checkout/elements-with-checkout-sessions-api/changelog.md (http-429)",
+        "https://docs.stripe.com/payments/checkout/migrating-prices.md (http-429)"
       ],
       "warnings": 19,
-      "ms": 11089
+      "ms": 10317
     },
     {
       "site": "https://cog.run",
@@ -36,7 +36,7 @@
         "https://cog.run/docs/notebooks.md (http-404)"
       ],
       "warnings": 221,
-      "ms": 2602
+      "ms": 2824
     },
     {
       "site": "https://mastra.ai",
@@ -45,8 +45,8 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 846,
-      "checked": 846,
+      "totalLinks": 847,
+      "checked": 847,
       "deadCount": 26,
       "failureSamples": [
         "https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md (http-404)",
@@ -54,7 +54,25 @@
         "https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md (http-404)"
       ],
       "warnings": 15,
-      "ms": 26271
+      "ms": 27651
+    },
+    {
+      "site": "https://docs.pinecone.io",
+      "host": "docs.pinecone.io",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 220,
+      "checked": 220,
+      "deadCount": 14,
+      "failureSamples": [
+        "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)",
+        "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md (md-url-serves-html)",
+        "https://raw.githubusercontent.com/pinecone-io/pinecone-api/refs/heads/main/2026-10/db_data_2026-10.oas.yaml (http-503)"
+      ],
+      "warnings": 60,
+      "ms": 8959
     },
     {
       "site": "https://verdaccio.org",
@@ -72,7 +90,7 @@
         "https://www.verdaccio.org/docs/auth (http-404)"
       ],
       "warnings": 2,
-      "ms": 2232
+      "ms": 4011
     },
     {
       "site": "https://console.groq.com",
@@ -90,7 +108,7 @@
         "https://console.groq.com/docs/coding-with-groq/more-tools (http-404)"
       ],
       "warnings": 1,
-      "ms": 2789
+      "ms": 2660
     },
     {
       "site": "https://bun.sh",
@@ -108,7 +126,43 @@
         "https://bun.com/docs/bundler/index.md (http-404)"
       ],
       "warnings": 321,
-      "ms": 5186
+      "ms": 5286
+    },
+    {
+      "site": "https://docs.crewai.com",
+      "host": "docs.crewai.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 887,
+      "checked": 887,
+      "deadCount": 3,
+      "failureSamples": [
+        "https://docs.crewai.com/_llms/pt-br/v1-15-47.txt (fetch-error: This operation was aborted)",
+        "https://docs.crewai.com/_llms/ko/v1-15-50.txt (fetch-error: This operation was aborted)",
+        "https://docs.crewai.com/_llms/ko/v1-15-50/tab-720a6a6f.txt (fetch-error: This operation was aborted)"
+      ],
+      "warnings": 374,
+      "ms": 121880
+    },
+    {
+      "site": "https://docs.together.ai",
+      "host": "docs.together.ai",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 434,
+      "checked": 434,
+      "deadCount": 3,
+      "failureSamples": [
+        "https://docs.together.ai/docs/pydanticai.md (fetch-error: This operation was aborted)",
+        "https://docs.together.ai/python-library.md (md-url-serves-html)",
+        "https://docs.together.ai/typescript-library.md (md-url-serves-html)"
+      ],
+      "warnings": 3,
+      "ms": 26854
     },
     {
       "site": "https://clerk.com",
@@ -125,7 +179,7 @@
         "https://github.com/clerk/clerk-sdk-python/blob/main/README.md (md-url-serves-html)"
       ],
       "warnings": 8,
-      "ms": 2554
+      "ms": 2592
     },
     {
       "site": "https://clickhouse.com",
@@ -142,7 +196,7 @@
         "https://clickhouse.com/docs/mcp (http-406)"
       ],
       "warnings": 8,
-      "ms": 4296
+      "ms": 6790
     },
     {
       "site": "https://cursor.com",
@@ -151,49 +205,32 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 627,
-      "checked": 627,
+      "totalLinks": 628,
+      "checked": 628,
       "deadCount": 2,
       "failureSamples": [
         "https://docs.grok.com/api/mcp (http-406)",
         "https://docs.grok.com/llms-full.txt (fetch-error: This operation was aborted)"
       ],
       "warnings": 1,
-      "ms": 67740
+      "ms": 53293
     },
     {
-      "site": "https://docs.pinecone.io",
-      "host": "docs.pinecone.io",
+      "site": "https://docs.apify.com",
+      "host": "docs.apify.com",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 220,
-      "checked": 220,
+      "totalLinks": 143,
+      "checked": 143,
       "deadCount": 2,
       "failureSamples": [
-        "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)",
-        "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md (md-url-serves-html)"
+        "https://raw.githubusercontent.com/apify/apify-client-rust/refs/heads/master/README.md (http-503)",
+        "https://raw.githubusercontent.com/apify/apify-client-java/refs/heads/master/README.md (http-503)"
       ],
-      "warnings": 60,
-      "ms": 6885
-    },
-    {
-      "site": "https://docs.together.ai",
-      "host": "docs.together.ai",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 433,
-      "checked": 433,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://docs.together.ai/python-library.md (md-url-serves-html)",
-        "https://docs.together.ai/typescript-library.md (md-url-serves-html)"
-      ],
-      "warnings": 3,
-      "ms": 9013
+      "warnings": 10,
+      "ms": 3776
     },
     {
       "site": "https://langchain-ai.github.io/langgraph",
@@ -210,7 +247,7 @@
         "https://docs.langchain.com/oss/python/langgraph/changelog-py.md (md-url-serves-html)"
       ],
       "warnings": 43,
-      "ms": 1434
+      "ms": 1597
     },
     {
       "site": "https://mintlify.com/docs",
@@ -227,7 +264,7 @@
         "mailto:sales@mintlify.com (fetch-error: fetch failed)"
       ],
       "warnings": 16,
-      "ms": 3664
+      "ms": 4427
     },
     {
       "site": "https://nuxt.com",
@@ -244,7 +281,7 @@
         "https://nuxt.com/mcp/admin (http-401)"
       ],
       "warnings": 2,
-      "ms": 13911
+      "ms": 12837
     },
     {
       "site": "https://openrouter.ai",
@@ -253,15 +290,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 54,
-      "checked": 54,
+      "totalLinks": 55,
+      "checked": 55,
       "deadCount": 2,
       "failureSamples": [
         "https://openrouter.ai/docs/mcp (http-405)",
         "https://openrouter.ai/api/v1/benchmarks (http-401)"
       ],
       "warnings": 3,
-      "ms": 1768
+      "ms": 2168
     },
     {
       "site": "https://orm.drizzle.team",
@@ -278,24 +315,24 @@
         "https://orm.drizzle.team/docs/mssql/query-utils.md (near-empty-body (58 bytes))"
       ],
       "warnings": 27,
-      "ms": 3002
+      "ms": 5805
     },
     {
-      "site": "https://qdrant.tech",
-      "host": "qdrant.tech",
+      "site": "https://resend.com",
+      "host": "resend.com",
       "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
+      "note": "MCP endpoint excluded: POST-only by design, 405 on GET",
+      "ignoredCount": 1,
       "sourceProblems": [],
-      "totalLinks": 103,
-      "checked": 103,
+      "totalLinks": 58,
+      "checked": 58,
       "deadCount": 2,
       "failureSamples": [
-        "https://qdrant.tech/documentation/ops-optimization.md (fetch-error: This operation was aborted)",
-        "https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)"
+        "https://raw.githubusercontent.com/resend/resend-skills/refs/heads/main/skills/email-best-practices/SKILL.md (http-503)",
+        "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)"
       ],
-      "warnings": 22,
-      "ms": 16258
+      "warnings": 21,
+      "ms": 4097
     },
     {
       "site": "https://supabase.com",
@@ -304,32 +341,15 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 964,
-      "checked": 964,
+      "totalLinks": 966,
+      "checked": 966,
       "deadCount": 2,
       "failureSamples": [
         "https://supabase.com/docs/guides/getting-started/features.md (http-404)",
         "https://mcp.supabase.com/mcp (http-401)"
       ],
       "warnings": 2,
-      "ms": 29407
-    },
-    {
-      "site": "https://vercel.com",
-      "host": "vercel.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 100,
-      "checked": 100,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)",
-        "https://vercel.com/docs/sitemap.md (http-404)"
-      ],
-      "warnings": 26,
-      "ms": 4435
+      "ms": 28086
     },
     {
       "site": "https://vuejs.org",
@@ -346,7 +366,7 @@
         "https://vuejs.org/tutorial.md (near-empty-body (25 bytes))"
       ],
       "warnings": 94,
-      "ms": 3235
+      "ms": 3197
     },
     {
       "site": "https://wagmi.sh",
@@ -363,23 +383,23 @@
         "https://wagmi.sh/react/guides/testing.md (near-empty-body (47 bytes))"
       ],
       "warnings": 559,
-      "ms": 3477
+      "ms": 4950
     },
     {
-      "site": "https://docs.crewai.com",
-      "host": "docs.crewai.com",
+      "site": "https://docs.mistral.ai",
+      "host": "docs.mistral.ai",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 863,
-      "checked": 863,
+      "totalLinks": 1004,
+      "checked": 1004,
       "deadCount": 1,
       "failureSamples": [
-        "https://docs.crewai.com/v1.13.0/enterprise-api.en.yaml (fetch-error: This operation was aborted)"
+        "https://docs.mistral.ai/resources/release-notes.md (md-url-serves-html)"
       ],
-      "warnings": 364,
-      "ms": 273108
+      "warnings": 1004,
+      "ms": 30834
     },
     {
       "site": "https://docs.temporal.io",
@@ -395,23 +415,55 @@
         "https://docs.temporal.io/api/mcp (http-405)"
       ],
       "warnings": 5,
-      "ms": 2671
+      "ms": 2178
     },
     {
-      "site": "https://resend.com",
-      "host": "resend.com",
+      "site": "https://qdrant.tech",
+      "host": "qdrant.tech",
       "status": "broken",
-      "note": "MCP endpoint excluded: POST-only by design, 405 on GET",
-      "ignoredCount": 1,
+      "note": "",
+      "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 58,
-      "checked": 58,
+      "totalLinks": 108,
+      "checked": 108,
       "deadCount": 1,
       "failureSamples": [
-        "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)"
+        "https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)"
       ],
-      "warnings": 21,
-      "ms": 3885
+      "warnings": 25,
+      "ms": 3572
+    },
+    {
+      "site": "https://remix.run",
+      "host": "remix.run",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 5,
+      "checked": 5,
+      "deadCount": 1,
+      "failureSamples": [
+        "https://raw.githubusercontent.com/remix-run/remix/main/.agents/skills/remix/SKILL.md (http-503)"
+      ],
+      "warnings": 5,
+      "ms": 1261
+    },
+    {
+      "site": "https://vercel.com",
+      "host": "vercel.com",
+      "status": "broken",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 100,
+      "checked": 100,
+      "deadCount": 1,
+      "failureSamples": [
+        "https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)"
+      ],
+      "warnings": 26,
+      "ms": 3288
     },
     {
       "site": "https://viem.sh",
@@ -420,30 +472,14 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 701,
-      "checked": 701,
+      "totalLinks": 704,
+      "checked": 704,
       "deadCount": 1,
       "failureSamples": [
         "https://viem.sh/index (http-404)"
       ],
-      "warnings": 702,
-      "ms": 25177
-    },
-    {
-      "site": "https://vite.dev",
-      "host": "vite.dev",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 43,
-      "checked": 43,
-      "deadCount": 1,
-      "failureSamples": [
-        "https://vite.dev/guide.md (fetch-error: This operation was aborted)"
-      ],
-      "warnings": 44,
-      "ms": 15187
+      "warnings": 705,
+      "ms": 21970
     },
     {
       "site": "https://www.assemblyai.com",
@@ -459,7 +495,7 @@
         "https://www.assemblyai.com/llms/models-previous-generation.md (http-404)"
       ],
       "warnings": 3,
-      "ms": 1421
+      "ms": 1409
     },
     {
       "site": "https://www.sanity.io",
@@ -475,7 +511,7 @@
         "https://www.sanity.io/guides (http-410)"
       ],
       "warnings": 2,
-      "ms": 19010
+      "ms": 19187
     },
     {
       "site": "https://ai-sdk.dev",
@@ -491,7 +527,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 35002
+      "ms": 35003
     },
     {
       "site": "https://convex.dev",
@@ -505,7 +541,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 54,
-      "ms": 1495
+      "ms": 1120
     },
     {
       "site": "https://deepgram.com",
@@ -519,7 +555,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 60,
-      "ms": 4779
+      "ms": 2363
     },
     {
       "site": "https://developers.cloudflare.com",
@@ -533,7 +569,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1037
+      "ms": 1082
     },
     {
       "site": "https://developers.raycast.com",
@@ -547,7 +583,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 5066
+      "ms": 4911
     },
     {
       "site": "https://docs.anthropic.com",
@@ -556,26 +592,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 1304,
-      "checked": 1304,
+      "totalLinks": 1352,
+      "checked": 1352,
       "deadCount": 0,
       "failureSamples": [],
-      "warnings": 389,
-      "ms": 36024
-    },
-    {
-      "site": "https://docs.apify.com",
-      "host": "docs.apify.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 143,
-      "checked": 143,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 10,
-      "ms": 3614
+      "warnings": 420,
+      "ms": 32634
     },
     {
       "site": "https://docs.datadoghq.com",
@@ -589,7 +611,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 2761
+      "ms": 2614
     },
     {
       "site": "https://docs.docker.com",
@@ -603,7 +625,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 2175
+      "ms": 1349
     },
     {
       "site": "https://docs.expo.dev",
@@ -617,7 +639,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 3,
-      "ms": 9577
+      "ms": 10062
     },
     {
       "site": "https://docs.github.com",
@@ -631,7 +653,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 2088
+      "ms": 2454
     },
     {
       "site": "https://docs.litellm.ai",
@@ -640,12 +662,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 722,
-      "checked": 722,
+      "totalLinks": 728,
+      "checked": 728,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 17,
-      "ms": 5510
+      "ms": 6909
     },
     {
       "site": "https://docs.livekit.io",
@@ -659,21 +681,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 5918
-    },
-    {
-      "site": "https://docs.mistral.ai",
-      "host": "docs.mistral.ai",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 841,
-      "checked": 841,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 841,
-      "ms": 24649
+      "ms": 5299
     },
     {
       "site": "https://docs.perplexity.ai",
@@ -682,12 +690,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 231,
-      "checked": 231,
+      "totalLinks": 235,
+      "checked": 235,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 8,
-      "ms": 11831
+      "ms": 12990
     },
     {
       "site": "https://docs.pydantic.dev",
@@ -701,7 +709,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 1723
+      "ms": 1714
     },
     {
       "site": "https://docs.railway.com",
@@ -715,7 +723,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 37,
-      "ms": 3326
+      "ms": 3403
     },
     {
       "site": "https://elevenlabs.io/docs",
@@ -729,7 +737,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 5380
+      "ms": 2939
     },
     {
       "site": "https://grafana.com/docs",
@@ -743,7 +751,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 236
+      "ms": 385
     },
     {
       "site": "https://hono.dev",
@@ -752,12 +760,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 99,
-      "checked": 99,
+      "totalLinks": 98,
+      "checked": 98,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 1139
+      "ms": 1689
     },
     {
       "site": "https://jazz.tools",
@@ -771,7 +779,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 2779
+      "ms": 2980
     },
     {
       "site": "https://modelcontextprotocol.io",
@@ -780,12 +788,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 366,
-      "checked": 366,
+      "totalLinks": 367,
+      "checked": 367,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 5339
+      "ms": 5609
     },
     {
       "site": "https://neon.tech",
@@ -794,12 +802,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 205,
-      "checked": 205,
+      "totalLinks": 210,
+      "checked": 210,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 31,
-      "ms": 6990
+      "ms": 5959
     },
     {
       "site": "https://nextjs.org",
@@ -813,7 +821,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 52,
-      "ms": 3667
+      "ms": 1594
     },
     {
       "site": "https://payloadcms.com",
@@ -827,7 +835,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 485
+      "ms": 477
     },
     {
       "site": "https://posthog.com",
@@ -841,7 +849,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 71,
-      "ms": 3175
+      "ms": 2768
     },
     {
       "site": "https://react.dev",
@@ -855,21 +863,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1975
-    },
-    {
-      "site": "https://remix.run",
-      "host": "remix.run",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 5,
-      "checked": 5,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 5,
-      "ms": 922
+      "ms": 2135
     },
     {
       "site": "https://svelte.dev",
@@ -883,7 +877,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 2,
-      "ms": 585
+      "ms": 392
     },
     {
       "site": "https://tanstack.com",
@@ -897,7 +891,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 22,
-      "ms": 2096
+      "ms": 3238
     },
     {
       "site": "https://trpc.io",
@@ -911,7 +905,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 1404
+      "ms": 2104
     },
     {
       "site": "https://turbo.build",
@@ -925,7 +919,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 112,
-      "ms": 4399
+      "ms": 3668
     },
     {
       "site": "https://upstash.com",
@@ -939,7 +933,21 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 11,
-      "ms": 1246
+      "ms": 1019
+    },
+    {
+      "site": "https://vite.dev",
+      "host": "vite.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 43,
+      "checked": 43,
+      "deadCount": 0,
+      "failureSamples": [],
+      "warnings": 44,
+      "ms": 1419
     },
     {
       "site": "https://weaviate.io",
@@ -953,7 +961,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 35,
-      "ms": 1804
+      "ms": 1278
     },
     {
       "site": "https://www.prisma.io/docs",
@@ -967,7 +975,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 1,
-      "ms": 2868
+      "ms": 2251
     },
     {
       "site": "https://zod.dev",
@@ -976,12 +984,12 @@
       "note": "",
       "ignoredCount": 0,
       "sourceProblems": [],
-      "totalLinks": 326,
-      "checked": 326,
+      "totalLinks": 333,
+      "checked": 333,
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 4978
+      "ms": 6016
     },
     {
       "site": "https://biomejs.dev",
@@ -997,7 +1005,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 273
+      "ms": 404
     },
     {
       "site": "https://docs.astro.build",
@@ -1013,7 +1021,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 109
+      "ms": 292
     },
     {
       "site": "https://docs.npmjs.com",
@@ -1029,7 +1037,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 168
+      "ms": 149
     },
     {
       "site": "https://effect.website",
@@ -1045,7 +1053,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 282
+      "ms": 281
     },
     {
       "site": "https://fastapi.tiangolo.com",
@@ -1061,7 +1069,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 180
+      "ms": 160
     },
     {
       "site": "https://kubernetes.io",
@@ -1077,7 +1085,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 108
+      "ms": 272
     },
     {
       "site": "https://redis.io/docs",
@@ -1093,7 +1101,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 553
+      "ms": 430
     },
     {
       "site": "https://strapi.io",
@@ -1109,7 +1117,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 203
+      "ms": 304
     },
     {
       "site": "https://tailwindcss.com",
@@ -1125,7 +1133,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 246
+      "ms": 360
     },
     {
       "site": "https://typescript-eslint.io",
@@ -1141,7 +1149,7 @@
       "deadCount": 0,
       "failureSamples": [],
       "warnings": 0,
-      "ms": 314
+      "ms": 144
     }
   ]
 }

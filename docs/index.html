@@ -41,14 +41,14 @@ footer code { font-size: .85em; }
 <body>
 <h1>llms.txt scoreboard</h1>
 <p class="sub">Weekly scan of major docs sites: does the deployed site actually serve what its llms.txt promises?
-Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-21 (checking every listed link).</p>
+Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-28 (checking every listed link).</p>
 
 <div class="tiles">
   <div class="tile"><b>74</b><span>sites scanned</span></div>
-  <div class="tile"><b style="color:var(--good)">35</b><span>✓ passing</span></div>
-  <div class="tile"><b style="color:var(--critical)">29</b><span>✗ broken</span></div>
+  <div class="tile"><b style="color:var(--good)">33</b><span>✓ passing</span></div>
+  <div class="tile"><b style="color:var(--critical)">31</b><span>✗ broken</span></div>
   <div class="tile"><b>10</b><span>– no llms.txt</span></div>
-  <div class="tile"><b>177</b><span>dead links found</span></div>
+  <div class="tile"><b>198</b><span>dead links found</span></div>
 </div>
 
 <div class="tablewrap">
@@ -59,8 +59,8 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td><a href="https://docs.stripe.com">docs.stripe.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">488 of 488</td>
-    <td class="num">58</td>
-    <td class="note">https://docs.stripe.com/payments/subscriptions.md (http-429) · samples.md excluded: answers 406 to non-browser user-agents only, ambiguous</td>
+    <td class="num">62</td>
+    <td class="note">https://docs.stripe.com/payments/checkout/adjustable-quantity.md (http-429) · samples.md excluded: answers 406 to non-browser user-agents only, ambiguous</td>
   </tr>
 <tr>
     <td><a href="https://cog.run">cog.run</a></td>
@@ -72,9 +72,16 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://mastra.ai">mastra.ai</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">846 of 846</td>
+    <td class="num">847 of 847</td>
     <td class="num">26</td>
     <td class="note">https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md (http-404)</td>
+  </tr>
+<tr>
+    <td><a href="https://docs.pinecone.io">docs.pinecone.io</a></td>
+    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+    <td class="num">220 of 220</td>
+    <td class="num">14</td>
+    <td class="note">https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)</td>
   </tr>
 <tr>
     <td><a href="https://verdaccio.org">verdaccio.org</a></td>
@@ -98,6 +105,20 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note">https://bun.com/docs/index.md (http-404)</td>
   </tr>
 <tr>
+    <td><a href="https://docs.crewai.com">docs.crewai.com</a></td>
+    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+    <td class="num">887 of 887</td>
+    <td class="num">3</td>
+    <td class="note">https://docs.crewai.com/_llms/pt-br/v1-15-47.txt (fetch-error: This operation was aborted)</td>
+  </tr>
+<tr>
+    <td><a href="https://docs.together.ai">docs.together.ai</a></td>
+    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+    <td class="num">434 of 434</td>
+    <td class="num">3</td>
+    <td class="note">https://docs.together.ai/docs/pydanticai.md (fetch-error: This operation was aborted)</td>
+  </tr>
+<tr>
     <td><a href="https://clerk.com">clerk.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">57 of 57</td>
@@ -114,23 +135,16 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://cursor.com">cursor.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">627 of 627</td>
+    <td class="num">628 of 628</td>
     <td class="num">2</td>
     <td class="note">https://docs.grok.com/api/mcp (http-406)</td>
   </tr>
 <tr>
-    <td><a href="https://docs.pinecone.io">docs.pinecone.io</a></td>
+    <td><a href="https://docs.apify.com">docs.apify.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">220 of 220</td>
+    <td class="num">143 of 143</td>
     <td class="num">2</td>
-    <td class="note">https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)</td>
-  </tr>
-<tr>
-    <td><a href="https://docs.together.ai">docs.together.ai</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">433 of 433</td>
-    <td class="num">2</td>
-    <td class="note">https://docs.together.ai/python-library.md (md-url-serves-html)</td>
+    <td class="note">https://raw.githubusercontent.com/apify/apify-client-rust/refs/heads/master/README.md (http-503)</td>
   </tr>
 <tr>
     <td><a href="https://langchain-ai.github.io/langgraph">langchain-ai.github.io/langgraph</a></td>
@@ -156,7 +170,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://openrouter.ai">openrouter.ai</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">54 of 54</td>
+    <td class="num">55 of 55</td>
     <td class="num">2</td>
     <td class="note">https://openrouter.ai/docs/mcp (http-405)</td>
   </tr>
@@ -168,25 +182,18 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note">https://orm.drizzle.team/docs/gotchas.md (near-empty-body (77 bytes))</td>
   </tr>
 <tr>
-    <td><a href="https://qdrant.tech">qdrant.tech</a></td>
+    <td><a href="https://resend.com">resend.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">103 of 103</td>
+    <td class="num">58 of 58</td>
     <td class="num">2</td>
-    <td class="note">https://qdrant.tech/documentation/ops-optimization.md (fetch-error: This operation was aborted)</td>
+    <td class="note">https://raw.githubusercontent.com/resend/resend-skills/refs/heads/main/skills/email-best-practices/SKILL.md (http-503) · MCP endpoint excluded: POST-only by design, 405 on GET</td>
   </tr>
 <tr>
     <td><a href="https://supabase.com">supabase.com</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">964 of 964</td>
+    <td class="num">966 of 966</td>
     <td class="num">2</td>
     <td class="note">https://supabase.com/docs/guides/getting-started/features.md (http-404)</td>
-  </tr>
-<tr>
-    <td><a href="https://vercel.com">vercel.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">100 of 100</td>
-    <td class="num">2</td>
-    <td class="note">https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)</td>
   </tr>
 <tr>
     <td><a href="https://vuejs.org">vuejs.org</a></td>
@@ -203,11 +210,11 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note">https://wagmi.sh/core/guides/testing.md (near-empty-body (46 bytes))</td>
   </tr>
 <tr>
-    <td><a href="https://docs.crewai.com">docs.crewai.com</a></td>
+    <td><a href="https://docs.mistral.ai">docs.mistral.ai</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">863 of 863</td>
+    <td class="num">1004 of 1004</td>
     <td class="num">1</td>
-    <td class="note">https://docs.crewai.com/v1.13.0/enterprise-api.en.yaml (fetch-error: This operation was aborted)</td>
+    <td class="note">https://docs.mistral.ai/resources/release-notes.md (md-url-serves-html)</td>
   </tr>
 <tr>
     <td><a href="https://docs.temporal.io">docs.temporal.io</a></td>
@@ -217,25 +224,32 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note">https://docs.temporal.io/api/mcp (http-405)</td>
   </tr>
 <tr>
-    <td><a href="https://resend.com">resend.com</a></td>
+    <td><a href="https://qdrant.tech">qdrant.tech</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">58 of 58</td>
+    <td class="num">108 of 108</td>
     <td class="num">1</td>
-    <td class="note">https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html) · MCP endpoint excluded: POST-only by design, 405 on GET</td>
+    <td class="note">https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)</td>
+  </tr>
+<tr>
+    <td><a href="https://remix.run">remix.run</a></td>
+    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+    <td class="num">5 of 5</td>
+    <td class="num">1</td>
+    <td class="note">https://raw.githubusercontent.com/remix-run/remix/main/.agents/skills/remix/SKILL.md (http-503)</td>
+  </tr>
+<tr>
+    <td><a href="https://vercel.com">vercel.com</a></td>
+    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+    <td class="num">100 of 100</td>
+    <td class="num">1</td>
+    <td class="note">https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)</td>
   </tr>
 <tr>
     <td><a href="https://viem.sh">viem.sh</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">701 of 701</td>
+    <td class="num">704 of 704</td>
     <td class="num">1</td>
     <td class="note">https://viem.sh/index (http-404)</td>
-  </tr>
-<tr>
-    <td><a href="https://vite.dev">vite.dev</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">43 of 43</td>
-    <td class="num">1</td>
-    <td class="note">https://vite.dev/guide.md (fetch-error: This operation was aborted)</td>
   </tr>
 <tr>
     <td><a href="https://www.assemblyai.com">www.assemblyai.com</a></td>
@@ -289,14 +303,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://docs.anthropic.com">docs.anthropic.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">1304 of 1304</td>
-    <td class="num">0</td>
-    <td class="note"></td>
-  </tr>
-<tr>
-    <td><a href="https://docs.apify.com">docs.apify.com</a></td>
-    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">143 of 143</td>
+    <td class="num">1352 of 1352</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -331,7 +338,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://docs.litellm.ai">docs.litellm.ai</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">722 of 722</td>
+    <td class="num">728 of 728</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -343,16 +350,9 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note"></td>
   </tr>
 <tr>
-    <td><a href="https://docs.mistral.ai">docs.mistral.ai</a></td>
-    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">841 of 841</td>
-    <td class="num">0</td>
-    <td class="note"></td>
-  </tr>
-<tr>
     <td><a href="https://docs.perplexity.ai">docs.perplexity.ai</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">231 of 231</td>
+    <td class="num">235 of 235</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -387,7 +387,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://hono.dev">hono.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">99 of 99</td>
+    <td class="num">98 of 98</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -401,14 +401,14 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://modelcontextprotocol.io">modelcontextprotocol.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">366 of 366</td>
+    <td class="num">367 of 367</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
 <tr>
     <td><a href="https://neon.tech">neon.tech</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">205 of 205</td>
+    <td class="num">210 of 210</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -437,13 +437,6 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td><a href="https://react.dev">react.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">181 of 181</td>
-    <td class="num">0</td>
-    <td class="note"></td>
-  </tr>
-<tr>
-    <td><a href="https://remix.run">remix.run</a></td>
-    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">5 of 5</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
@@ -483,6 +476,13 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="note"></td>
   </tr>
 <tr>
+    <td><a href="https://vite.dev">vite.dev</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">43 of 43</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr>
     <td><a href="https://weaviate.io">weaviate.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">15 of 15</td>
@@ -499,7 +499,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 <tr>
     <td><a href="https://zod.dev">zod.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">326 of 326</td>
+    <td class="num">333 of 333</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
