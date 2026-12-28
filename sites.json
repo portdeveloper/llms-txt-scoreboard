@@ -61,22 +61,16 @@
   "https://docs.crewai.com",
   "https://neon.tech",
   "https://upstash.com",
-  {
-    "url": "https://resend.com",
-    "ignore": [
-      "https://mcp.resend.com/mcp"
-    ],
-    "note": "MCP endpoint excluded: POST-only by design, 405 on GET"
-  },
+  "https://resend.com",
   "https://clerk.com",
-  "https://qdrant.tech",
   {
-    "url": "https://weaviate.io",
+    "url": "https://qdrant.tech",
     "ignore": [
-      "https://github.com/weaviate/"
+      "https://app.drata.com/trust/"
     ],
-    "note": "github.com blob links excluded: render HTML by design"
+    "note": "External Drata Trust Center excluded: returns 403 bot-challenge to automated fetches"
   },
+  "https://weaviate.io",
   "https://docs.pinecone.io",
   "https://clickhouse.com",
   "https://tanstack.com",
@@ -94,7 +88,13 @@
   "https://deepgram.com",
   "https://www.assemblyai.com",
   "https://docs.together.ai",
-  "https://openrouter.ai",
+  {
+    "url": "https://openrouter.ai",
+    "ignore": [
+      "https://openrouter.ai/api/v1/benchmarks"
+    ],
+    "note": "Authenticated REST API endpoint excluded: requires API key (401 on bare GET)"
+  },
   "https://jazz.tools",
   "https://cog.run",
   "https://viem.sh",

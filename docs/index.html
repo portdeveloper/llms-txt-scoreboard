@@ -4,569 +4,599 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llms.txt scoreboard</title>
-<meta name="description" content="Weekly health scan of major docs sites' llms.txt files: dead links, HTML shells, and missing files, checked against what each site actually serves.">
-<style>
-:root {
+<meta name="description" content="Weekly health scan of major docs sites' llms.txt files: verified dead links, HTML shells, and missing files, checked against what each site actually serves.">
+<style>:root {
   color-scheme: light;
-  --surface: #fcfcfb; --text: #0b0b0b; --secondary: #52514e; --muted: #8a897f;
-  --good: #0ca30c; --critical: #d03b3b; --warning: #b07700; --line: #e5e4df;
+  --surface: #fcfcfb; --surface-2: #f4f3ef; --text: #0b0b0b; --secondary: #52514e; --muted: #8a897f;
+  --good: #0ca30c; --critical: #d03b3b; --warning: #b07700; --line: #e5e4df; --link: #1c5aa6;
 }
 @media (prefers-color-scheme: dark) {
   :root { color-scheme: dark;
-    --surface: #1a1a19; --text: #ffffff; --secondary: #c3c2b7; --muted: #8a897f;
-    --good: #0ca30c; --critical: #d03b3b; --warning: #fab219; --line: #33322f;
+    --surface: #1a1a19; --surface-2: #242321; --text: #ffffff; --secondary: #c3c2b7; --muted: #8a897f;
+    --good: #2ec24c; --critical: #f05a5a; --warning: #fab219; --line: #33322f; --link: #7cb3f5;
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0 auto; max-width: 72rem; padding: 2rem 1rem 4rem; background: var(--surface);
-  color: var(--text); font: 16px/1.55 system-ui, sans-serif; }
-h1 { font-size: 1.6rem; margin: 0 0 .3rem; }
-.sub { color: var(--secondary); margin: 0 0 1.6rem; }
-.tiles { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1.8rem; }
-.tile { border: 1px solid var(--line); border-radius: 8px; padding: .7rem 1.1rem; min-width: 8.5rem; }
-.tile b { display: block; font-size: 1.5rem; }
-.tile span { color: var(--secondary); font-size: .85rem; }
+body { margin: 0 auto; max-width: 74rem; padding: 2rem 1rem 4rem; background: var(--surface);
+  color: var(--text); font: 16px/1.55 system-ui, -apple-system, sans-serif; }
+h1 { font-size: 1.65rem; margin: 0 0 .35rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .7rem; }
+.sub { color: var(--secondary); margin: 0 0 1.5rem; }
+.tiles { display: flex; flex-wrap: wrap; gap: .85rem; margin: 0 0 1.4rem; }
+.tile { border: 1px solid var(--line); border-radius: 8px; padding: .65rem 1.05rem; min-width: 8rem; }
+.tile b { display: block; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--secondary); font-size: .84rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0 0 1.1rem; }
+.pill { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px;
+  padding: .3rem .8rem; font: inherit; font-size: .86rem; cursor: pointer; }
+.pill.active { background: var(--text); color: var(--surface); border-color: var(--text); }
+.search { margin-left: auto; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  border-radius: 6px; padding: .35rem .65rem; font: inherit; font-size: .88rem; min-width: 14rem; }
 .tablewrap { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-th, td { text-align: left; padding: .5rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { color: var(--secondary); font-weight: 600; }
-td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+th, td { text-align: left; padding: .52rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--secondary); font-weight: 600; white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .status { font-weight: 600; white-space: nowrap; }
-.note { color: var(--secondary); font-size: .85rem; word-break: break-all; max-width: 28rem; }
-a { color: inherit; }
-footer { margin-top: 2rem; color: var(--secondary); font-size: .9rem; }
-footer code { font-size: .85em; }
-</style>
+.note { color: var(--secondary); font-size: .85rem; word-break: break-word; max-width: 30rem; }
+.report-link { font-size: .84rem; color: var(--link); white-space: nowrap; margin-left: .45rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; }
+pre { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem;
+  overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+.btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 6px;
+  padding: .42rem .85rem; font: inherit; font-size: .88rem; cursor: pointer; }
+.btn:hover { border-color: var(--secondary); }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 1.4rem; }
+.badge-pill { display: inline-block; padding: .12rem .5rem; border-radius: 4px; background: var(--surface-2);
+  border: 1px solid var(--line); font-size: .82rem; font-family: ui-monospace, monospace; }
+.fixes { list-style: none; padding: 0; margin: 0; }
+.fixes li { padding: .55rem 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+.fixes .meta { color: var(--secondary); font-size: .84rem; }
+footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--secondary); font-size: .9rem; }</style>
 </head>
 <body>
 <h1>llms.txt scoreboard</h1>
-<p class="sub">Weekly scan of major docs sites: does the deployed site actually serve what its llms.txt promises?
-Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-28 (checking every listed link).</p>
+<p class="sub">Weekly scan of major developer &amp; AI docs sites: does the deployed site actually serve what its <code>llms.txt</code> promises?
+Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-28 (skips <code>mailto:</code>, intentional MCP 401/405/406 endpoints, and GitHub blob viewers; retries transient errors).</p>
 
 <div class="tiles">
   <div class="tile"><b>74</b><span>sites scanned</span></div>
-  <div class="tile"><b style="color:var(--good)">33</b><span>✓ passing</span></div>
-  <div class="tile"><b style="color:var(--critical)">31</b><span>✗ broken</span></div>
+  <div class="tile"><b style="color:var(--good)">42</b><span>✓ passing</span></div>
+  <div class="tile"><b style="color:var(--warning)">13</b><span>△ minor (1–2, &lt;5%)</span></div>
+  <div class="tile"><b style="color:var(--critical)">5</b><span>✗ broken</span></div>
+  <div class="tile"><b style="color:var(--warning)">4</b><span>! scan error</span></div>
   <div class="tile"><b>10</b><span>– no llms.txt</span></div>
-  <div class="tile"><b>198</b><span>dead links found</span></div>
+  <div class="tile"><b>99</b><span>verified dead links</span></div>
+</div>
+
+<div class="controls">
+  <button class="pill active" data-filter="all" type="button">All (74)</button>
+  <button class="pill" data-filter="broken" type="button">Broken (5)</button>
+  <button class="pill" data-filter="minor" type="button">Minor (13)</button>
+  <button class="pill" data-filter="pass" type="button">Passing (42)</button>
+  <button class="pill" data-filter="error" type="button">Scan error (4)</button>
+  <button class="pill" data-filter="missing" type="button">Missing (10)</button>
+  <input class="search" id="search" type="search" placeholder="Filter by host…" aria-label="Filter sites by host">
 </div>
 
 <div class="tablewrap">
 <table>
-  <thead><tr><th>site</th><th>status</th><th class="num">links checked</th><th class="num">dead</th><th>first failure</th></tr></thead>
-  <tbody>
-<tr>
-    <td><a href="https://docs.stripe.com">docs.stripe.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">488 of 488</td>
-    <td class="num">62</td>
-    <td class="note">https://docs.stripe.com/payments/checkout/adjustable-quantity.md (http-429) · samples.md excluded: answers 406 to non-browser user-agents only, ambiguous</td>
-  </tr>
-<tr>
-    <td><a href="https://cog.run">cog.run</a></td>
+  <thead><tr><th>site</th><th>status</th><th class="num">links checked</th><th class="num">dead</th><th>first failure / notes</th></tr></thead>
+  <tbody id="rows">
+<tr data-status="broken" data-host="cog.run">
+    <td><a href="https://cog.run">cog.run</a><a class="report-link" href="sites/cog.run.html">report →</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">97 of 97</td>
-    <td class="num">32</td>
+    <td class="num"><a href="sites/cog.run.html">30</a></td>
     <td class="note">https://cog.run/docs/getting-started.md (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://mastra.ai">mastra.ai</a></td>
+<tr data-status="broken" data-host="mastra.ai">
+    <td><a href="https://mastra.ai">mastra.ai</a><a class="report-link" href="sites/mastra.ai.html">report →</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">847 of 847</td>
-    <td class="num">26</td>
+    <td class="num"><a href="sites/mastra.ai.html">26</a></td>
     <td class="note">https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://docs.pinecone.io">docs.pinecone.io</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">220 of 220</td>
-    <td class="num">14</td>
-    <td class="note">https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)</td>
-  </tr>
-<tr>
-    <td><a href="https://verdaccio.org">verdaccio.org</a></td>
+<tr data-status="broken" data-host="verdaccio.org">
+    <td><a href="https://verdaccio.org">verdaccio.org</a><a class="report-link" href="sites/verdaccio.org.html">report →</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">57 of 57</td>
-    <td class="num">9</td>
+    <td class="num"><a href="sites/verdaccio.org.html">9</a></td>
     <td class="note">https://www.verdaccio.org/docs/install (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://console.groq.com">console.groq.com</a></td>
+<tr data-status="broken" data-host="console.groq.com">
+    <td><a href="https://console.groq.com">console.groq.com</a><a class="report-link" href="sites/console.groq.com.html">report →</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">133 of 133</td>
-    <td class="num">8</td>
+    <td class="num"><a href="sites/console.groq.com.html">8</a></td>
     <td class="note">https://console.groq.com/docs/coding-with-groq/recommended-models (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://bun.sh">bun.sh</a></td>
+<tr data-status="broken" data-host="bun.sh">
+    <td><a href="https://bun.sh">bun.sh</a><a class="report-link" href="sites/bun.sh.html">report →</a></td>
     <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
     <td class="num">321 of 321</td>
-    <td class="num">7</td>
+    <td class="num"><a href="sites/bun.sh.html">7</a></td>
     <td class="note">https://bun.com/docs/index.md (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://docs.crewai.com">docs.crewai.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">887 of 887</td>
-    <td class="num">3</td>
-    <td class="note">https://docs.crewai.com/_llms/pt-br/v1-15-47.txt (fetch-error: This operation was aborted)</td>
+<tr data-status="minor" data-host="docs.pinecone.io">
+    <td><a href="https://docs.pinecone.io">docs.pinecone.io</a><a class="report-link" href="sites/docs.pinecone.io.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
+    <td class="num">220 of 220</td>
+    <td class="num"><a href="sites/docs.pinecone.io.html">2</a></td>
+    <td class="note">https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://docs.together.ai">docs.together.ai</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="docs.together.ai">
+    <td><a href="https://docs.together.ai">docs.together.ai</a><a class="report-link" href="sites/docs.together.ai.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">434 of 434</td>
-    <td class="num">3</td>
-    <td class="note">https://docs.together.ai/docs/pydanticai.md (fetch-error: This operation was aborted)</td>
+    <td class="num"><a href="sites/docs.together.ai.html">2</a></td>
+    <td class="note">https://docs.together.ai/python-library.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://clerk.com">clerk.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">57 of 57</td>
-    <td class="num">2</td>
-    <td class="note">https://github.com/clerk/clerk-sdk-csharp/blob/main/README.md (md-url-serves-html)</td>
-  </tr>
-<tr>
-    <td><a href="https://clickhouse.com">clickhouse.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">38 of 38</td>
-    <td class="num">2</td>
-    <td class="note">https://mcp.clickhouse.cloud/clickstack (http-401)</td>
-  </tr>
-<tr>
-    <td><a href="https://cursor.com">cursor.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">628 of 628</td>
-    <td class="num">2</td>
-    <td class="note">https://docs.grok.com/api/mcp (http-406)</td>
-  </tr>
-<tr>
-    <td><a href="https://docs.apify.com">docs.apify.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">143 of 143</td>
-    <td class="num">2</td>
-    <td class="note">https://raw.githubusercontent.com/apify/apify-client-rust/refs/heads/master/README.md (http-503)</td>
-  </tr>
-<tr>
-    <td><a href="https://langchain-ai.github.io/langgraph">langchain-ai.github.io/langgraph</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="langchain-ai.github.io/langgraph">
+    <td><a href="https://langchain-ai.github.io/langgraph">langchain-ai.github.io/langgraph</a><a class="report-link" href="sites/langchain-ai.github.io-langgraph.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">43 of 43</td>
-    <td class="num">2</td>
+    <td class="num"><a href="sites/langchain-ai.github.io-langgraph.html">2</a></td>
     <td class="note">https://docs.langchain.com/oss/python/langgraph/changelog-js.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://mintlify.com/docs">mintlify.com/docs</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">101 of 101</td>
-    <td class="num">2</td>
-    <td class="note">mailto:sales@mintlify.com (fetch-error: fetch failed)</td>
-  </tr>
-<tr>
-    <td><a href="https://nuxt.com">nuxt.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">465 of 465</td>
-    <td class="num">2</td>
-    <td class="note">https://nuxt.com/mcp (http-406)</td>
-  </tr>
-<tr>
-    <td><a href="https://openrouter.ai">openrouter.ai</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">55 of 55</td>
-    <td class="num">2</td>
-    <td class="note">https://openrouter.ai/docs/mcp (http-405)</td>
-  </tr>
-<tr>
-    <td><a href="https://orm.drizzle.team">orm.drizzle.team</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="orm.drizzle.team">
+    <td><a href="https://orm.drizzle.team">orm.drizzle.team</a><a class="report-link" href="sites/orm.drizzle.team.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">471 of 471</td>
-    <td class="num">2</td>
+    <td class="num"><a href="sites/orm.drizzle.team.html">2</a></td>
     <td class="note">https://orm.drizzle.team/docs/gotchas.md (near-empty-body (77 bytes))</td>
   </tr>
-<tr>
-    <td><a href="https://resend.com">resend.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">58 of 58</td>
-    <td class="num">2</td>
-    <td class="note">https://raw.githubusercontent.com/resend/resend-skills/refs/heads/main/skills/email-best-practices/SKILL.md (http-503) · MCP endpoint excluded: POST-only by design, 405 on GET</td>
-  </tr>
-<tr>
-    <td><a href="https://supabase.com">supabase.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">966 of 966</td>
-    <td class="num">2</td>
-    <td class="note">https://supabase.com/docs/guides/getting-started/features.md (http-404)</td>
-  </tr>
-<tr>
-    <td><a href="https://vuejs.org">vuejs.org</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="vuejs.org">
+    <td><a href="https://vuejs.org">vuejs.org</a><a class="report-link" href="sites/vuejs.org.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">94 of 94</td>
-    <td class="num">2</td>
+    <td class="num"><a href="sites/vuejs.org.html">2</a></td>
     <td class="note">https://vuejs.org/api.md (near-empty-body (20 bytes))</td>
   </tr>
-<tr>
-    <td><a href="https://wagmi.sh">wagmi.sh</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="wagmi.sh">
+    <td><a href="https://wagmi.sh">wagmi.sh</a><a class="report-link" href="sites/wagmi.sh.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">559 of 559</td>
-    <td class="num">2</td>
+    <td class="num"><a href="sites/wagmi.sh.html">2</a></td>
     <td class="note">https://wagmi.sh/core/guides/testing.md (near-empty-body (46 bytes))</td>
   </tr>
-<tr>
-    <td><a href="https://docs.mistral.ai">docs.mistral.ai</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="docs.mistral.ai">
+    <td><a href="https://docs.mistral.ai">docs.mistral.ai</a><a class="report-link" href="sites/docs.mistral.ai.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">1004 of 1004</td>
-    <td class="num">1</td>
+    <td class="num"><a href="sites/docs.mistral.ai.html">1</a></td>
     <td class="note">https://docs.mistral.ai/resources/release-notes.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://docs.temporal.io">docs.temporal.io</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">149 of 149</td>
-    <td class="num">1</td>
-    <td class="note">https://docs.temporal.io/api/mcp (http-405)</td>
+<tr data-status="minor" data-host="resend.com">
+    <td><a href="https://resend.com">resend.com</a><a class="report-link" href="sites/resend.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
+    <td class="num">58 of 58</td>
+    <td class="num"><a href="sites/resend.com.html">1</a></td>
+    <td class="note">https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://qdrant.tech">qdrant.tech</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">108 of 108</td>
-    <td class="num">1</td>
-    <td class="note">https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)</td>
+<tr data-status="minor" data-host="supabase.com">
+    <td><a href="https://supabase.com">supabase.com</a><a class="report-link" href="sites/supabase.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
+    <td class="num">966 of 966</td>
+    <td class="num"><a href="sites/supabase.com.html">1</a></td>
+    <td class="note">https://supabase.com/docs/guides/getting-started/features.md (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://remix.run">remix.run</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">5 of 5</td>
-    <td class="num">1</td>
-    <td class="note">https://raw.githubusercontent.com/remix-run/remix/main/.agents/skills/remix/SKILL.md (http-503)</td>
-  </tr>
-<tr>
-    <td><a href="https://vercel.com">vercel.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="vercel.com">
+    <td><a href="https://vercel.com">vercel.com</a><a class="report-link" href="sites/vercel.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">100 of 100</td>
-    <td class="num">1</td>
+    <td class="num"><a href="sites/vercel.com.html">1</a></td>
     <td class="note">https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)</td>
   </tr>
-<tr>
-    <td><a href="https://viem.sh">viem.sh</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="viem.sh">
+    <td><a href="https://viem.sh">viem.sh</a><a class="report-link" href="sites/viem.sh.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">704 of 704</td>
-    <td class="num">1</td>
+    <td class="num"><a href="sites/viem.sh.html">1</a></td>
     <td class="note">https://viem.sh/index (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://www.assemblyai.com">www.assemblyai.com</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="www.assemblyai.com">
+    <td><a href="https://www.assemblyai.com">www.assemblyai.com</a><a class="report-link" href="sites/www.assemblyai.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">35 of 35</td>
-    <td class="num">1</td>
+    <td class="num"><a href="sites/www.assemblyai.com.html">1</a></td>
     <td class="note">https://www.assemblyai.com/llms/models-previous-generation.md (http-404)</td>
   </tr>
-<tr>
-    <td><a href="https://www.sanity.io">www.sanity.io</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
+<tr data-status="minor" data-host="www.sanity.io">
+    <td><a href="https://www.sanity.io">www.sanity.io</a><a class="report-link" href="sites/www.sanity.io.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
     <td class="num">179 of 179</td>
-    <td class="num">1</td>
+    <td class="num"><a href="sites/www.sanity.io.html">1</a></td>
     <td class="note">https://www.sanity.io/guides (http-410) · one URL excluded: fetches fine in browsers, tool-side fetch issue under investigation</td>
   </tr>
-<tr>
-    <td><a href="https://ai-sdk.dev">ai-sdk.dev</a></td>
-    <td><span class="status" style="color:var(--critical)">✗&nbsp;broken</span></td>
-    <td class="num">0 of 0</td>
-    <td class="num">0</td>
+<tr data-status="error" data-host="ai-sdk.dev">
+    <td><a href="https://ai-sdk.dev">ai-sdk.dev</a><a class="report-link" href="sites/ai-sdk.dev.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">!&nbsp;scan error</span></td>
+    <td class="num">–</td>
+    <td class="num">–</td>
     <td class="note">fetch-error: This operation was aborted</td>
   </tr>
-<tr>
+<tr data-status="error" data-host="cursor.com">
+    <td><a href="https://cursor.com">cursor.com</a><a class="report-link" href="sites/cursor.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">!&nbsp;scan error</span></td>
+    <td class="num">628 of 628</td>
+    <td class="num">–</td>
+    <td class="note">1 transient timeout/5xx</td>
+  </tr>
+<tr data-status="error" data-host="docs.crewai.com">
+    <td><a href="https://docs.crewai.com">docs.crewai.com</a><a class="report-link" href="sites/docs.crewai.com.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">!&nbsp;scan error</span></td>
+    <td class="num">887 of 887</td>
+    <td class="num">–</td>
+    <td class="note">2 transient timeout/5xx</td>
+  </tr>
+<tr data-status="error" data-host="docs.perplexity.ai">
+    <td><a href="https://docs.perplexity.ai">docs.perplexity.ai</a><a class="report-link" href="sites/docs.perplexity.ai.html">report →</a></td>
+    <td><span class="status" style="color:var(--warning)">!&nbsp;scan error</span></td>
+    <td class="num">235 of 235</td>
+    <td class="num">–</td>
+    <td class="note">1 transient timeout/5xx</td>
+  </tr>
+<tr data-status="pass" data-host="clerk.com">
+    <td><a href="https://clerk.com">clerk.com</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">57 of 57</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="clickhouse.com">
+    <td><a href="https://clickhouse.com">clickhouse.com</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">38 of 38</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="convex.dev">
     <td><a href="https://convex.dev">convex.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">40 of 40</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="deepgram.com">
     <td><a href="https://deepgram.com">deepgram.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">61 of 61</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="developers.cloudflare.com">
     <td><a href="https://developers.cloudflare.com">developers.cloudflare.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">113 of 113</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="developers.raycast.com">
     <td><a href="https://developers.raycast.com">developers.raycast.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">121 of 121</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.anthropic.com">
     <td><a href="https://docs.anthropic.com">docs.anthropic.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">1352 of 1352</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.apify.com">
+    <td><a href="https://docs.apify.com">docs.apify.com</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">143 of 143</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="docs.datadoghq.com">
     <td><a href="https://docs.datadoghq.com">docs.datadoghq.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">78 of 78</td>
     <td class="num">0</td>
     <td class="note">two nested one-link index llms.txt files excluded: valid but tiny, tripped the near-empty check</td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.docker.com">
     <td><a href="https://docs.docker.com">docs.docker.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">47 of 47</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.expo.dev">
     <td><a href="https://docs.expo.dev">docs.expo.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">643 of 643</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.github.com">
     <td><a href="https://docs.github.com">docs.github.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">117 of 117</td>
     <td class="num">0</td>
     <td class="note">3 parameterized API endpoints excluded; they 400 as bare links by design (see github/docs#45452)</td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.litellm.ai">
     <td><a href="https://docs.litellm.ai">docs.litellm.ai</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">728 of 728</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.livekit.io">
     <td><a href="https://docs.livekit.io">docs.livekit.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">23 of 23</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
-    <td><a href="https://docs.perplexity.ai">docs.perplexity.ai</a></td>
-    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
-    <td class="num">235 of 235</td>
-    <td class="num">0</td>
-    <td class="note"></td>
-  </tr>
-<tr>
+<tr data-status="pass" data-host="docs.pydantic.dev">
     <td><a href="https://docs.pydantic.dev">docs.pydantic.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">91 of 91</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.railway.com">
     <td><a href="https://docs.railway.com">docs.railway.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">345 of 345</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="docs.stripe.com">
+    <td><a href="https://docs.stripe.com">docs.stripe.com</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">488 of 488</td>
+    <td class="num">0</td>
+    <td class="note">samples.md excluded: answers 406 to non-browser user-agents only, ambiguous</td>
+  </tr>
+<tr data-status="pass" data-host="docs.temporal.io">
+    <td><a href="https://docs.temporal.io">docs.temporal.io</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">149 of 149</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="elevenlabs.io/docs">
     <td><a href="https://elevenlabs.io/docs">elevenlabs.io/docs</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">79 of 79</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="grafana.com/docs">
     <td><a href="https://grafana.com/docs">grafana.com/docs</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">1 of 1</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="hono.dev">
     <td><a href="https://hono.dev">hono.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">98 of 98</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="jazz.tools">
     <td><a href="https://jazz.tools">jazz.tools</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">72 of 72</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="mintlify.com/docs">
+    <td><a href="https://mintlify.com/docs">mintlify.com/docs</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">101 of 101</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="modelcontextprotocol.io">
     <td><a href="https://modelcontextprotocol.io">modelcontextprotocol.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">367 of 367</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="neon.tech">
     <td><a href="https://neon.tech">neon.tech</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">210 of 210</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="nextjs.org">
     <td><a href="https://nextjs.org">nextjs.org</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">59 of 59</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="nuxt.com">
+    <td><a href="https://nuxt.com">nuxt.com</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">465 of 465</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="openrouter.ai">
+    <td><a href="https://openrouter.ai">openrouter.ai</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">55 of 55</td>
+    <td class="num">0</td>
+    <td class="note">Authenticated REST API endpoint excluded: requires API key (401 on bare GET)</td>
+  </tr>
+<tr data-status="pass" data-host="payloadcms.com">
     <td><a href="https://payloadcms.com">payloadcms.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">4 of 4</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="posthog.com">
     <td><a href="https://posthog.com">posthog.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">84 of 84</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="qdrant.tech">
+    <td><a href="https://qdrant.tech">qdrant.tech</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">108 of 108</td>
+    <td class="num">0</td>
+    <td class="note">External Drata Trust Center excluded: returns 403 bot-challenge to automated fetches</td>
+  </tr>
+<tr data-status="pass" data-host="react.dev">
     <td><a href="https://react.dev">react.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">181 of 181</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="remix.run">
+    <td><a href="https://remix.run">remix.run</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">5 of 5</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
+<tr data-status="pass" data-host="svelte.dev">
     <td><a href="https://svelte.dev">svelte.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">7 of 7</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="tanstack.com">
     <td><a href="https://tanstack.com">tanstack.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">38 of 38</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="trpc.io">
     <td><a href="https://trpc.io">trpc.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">92 of 92</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="turbo.build">
     <td><a href="https://turbo.build">turbo.build</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">111 of 111</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="upstash.com">
     <td><a href="https://upstash.com">upstash.com</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">29 of 29</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="vite.dev">
     <td><a href="https://vite.dev">vite.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">43 of 43</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="weaviate.io">
     <td><a href="https://weaviate.io">weaviate.io</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">15 of 15</td>
     <td class="num">0</td>
-    <td class="note">github.com blob links excluded: render HTML by design</td>
+    <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="www.prisma.io/docs">
     <td><a href="https://www.prisma.io/docs">www.prisma.io/docs</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">42 of 42</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="pass" data-host="zod.dev">
     <td><a href="https://zod.dev">zod.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
     <td class="num">333 of 333</td>
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="biomejs.dev">
     <td><a href="https://biomejs.dev">biomejs.dev</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="docs.astro.build">
     <td><a href="https://docs.astro.build">docs.astro.build</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="docs.npmjs.com">
     <td><a href="https://docs.npmjs.com">docs.npmjs.com</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="effect.website">
     <td><a href="https://effect.website">effect.website</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="fastapi.tiangolo.com">
     <td><a href="https://fastapi.tiangolo.com">fastapi.tiangolo.com</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="kubernetes.io">
     <td><a href="https://kubernetes.io">kubernetes.io</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="redis.io/docs">
     <td><a href="https://redis.io/docs">redis.io/docs</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="strapi.io">
     <td><a href="https://strapi.io">strapi.io</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="tailwindcss.com">
     <td><a href="https://tailwindcss.com">tailwindcss.com</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
     <td class="num">–</td>
     <td class="note">llms.txt returns 404</td>
   </tr>
-<tr>
+<tr data-status="missing" data-host="typescript-eslint.io">
     <td><a href="https://typescript-eslint.io">typescript-eslint.io</a></td>
     <td><span class="status" style="color:var(--muted)">–&nbsp;no llms.txt</span></td>
     <td class="num">–</td>
@@ -577,11 +607,42 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
 </table>
 </div>
 
+<h2>Reported &amp; upstream tracking (1)</h2>
+<ul class="fixes">
+  <li>
+    <strong>docs.github.com</strong> — Reported 3 bare parameterized API endpoints in llms.txt returning 400 as linked
+    <span class="meta">(<a href="https://github.com/github/docs/issues/45452">issue/PR</a> · Triaged &amp; documented (by design) · 2026-08-11)</span>
+  </li>
+</ul>
+
 <footer>
 <p>Check your own site: <code>npx llms-txt-check https://your-docs-site.com</code>, or add
 <a href="https://github.com/portdeveloper/llms-txt-check-action">the GitHub Action</a> to CI.
-Broken and want the details, or missing from the list? <a href="https://github.com/portdeveloper/llms-txt-scoreboard/issues">Open an issue</a>.</p>
-<p>Status badges per site are served from <code>badges/&lt;host&gt;.json</code> for use with shields.io endpoints.</p>
+Broken and want a rescan after fixing, or missing from the list? <a href="https://github.com/portdeveloper/llms-txt-scoreboard/issues">Open an issue</a>.</p>
+<p>Status badges per site are served from <code>badges/&lt;host&gt;.json</code> for shields.io endpoints. Built by <a href="https://portdeveloper.github.io/">port</a>.</p>
 </footer>
+
+<script>
+const rows = Array.from(document.querySelectorAll("#rows tr"));
+let activeFilter = "all";
+const searchEl = document.getElementById("search");
+function apply() {
+  const q = searchEl.value.trim().toLowerCase();
+  for (const tr of rows) {
+    const statusOk = activeFilter === "all" || tr.dataset.status === activeFilter;
+    const textOk = !q || tr.dataset.host.includes(q);
+    tr.style.display = statusOk && textOk ? "" : "none";
+  }
+}
+document.querySelectorAll(".pill").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeFilter = btn.dataset.filter;
+    apply();
+  });
+});
+searchEl.addEventListener("input", apply);
+</script>
 </body>
 </html>

@@ -1,1155 +1,2488 @@
 {
-  "scannedAt": "2026-12-28T17:24:34.943Z",
+  "scannedAt": "2026-12-28T20:36:42.012Z",
   "sample": null,
   "results": [
     {
-      "site": "https://docs.stripe.com",
-      "host": "docs.stripe.com",
-      "status": "broken",
-      "note": "samples.md excluded: answers 406 to non-browser user-agents only, ambiguous",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 488,
-      "checked": 488,
-      "deadCount": 62,
-      "failureSamples": [
-        "https://docs.stripe.com/payments/checkout/adjustable-quantity.md (http-429)",
-        "https://docs.stripe.com/checkout/elements-with-checkout-sessions-api/changelog.md (http-429)",
-        "https://docs.stripe.com/payments/checkout/migrating-prices.md (http-429)"
-      ],
-      "warnings": 19,
-      "ms": 10317
-    },
-    {
       "site": "https://cog.run",
+      "source": "https://cog.run/llms.txt",
       "host": "cog.run",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 97,
       "checked": 97,
-      "deadCount": 32,
+      "deadCount": 30,
+      "transientCount": 1,
+      "failures": [
+        {
+          "url": "https://cog.run/docs/getting-started.md",
+          "title": "Get started with an example model",
+          "line": 226,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/getting-started-own-model.md",
+          "title": "Get started with your own model",
+          "line": 227,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/notebooks.md",
+          "title": "Using Cog with notebooks",
+          "line": 228,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/wsl2/wsl2.md",
+          "title": "Using Cog with Windows 11",
+          "line": 229,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/examples.md",
+          "title": "Browse the example models in this repo",
+          "line": 230,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/deploy.md",
+          "title": "Deploy models with Cog",
+          "line": 231,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/yaml.md",
+          "title": "`cog.yaml` reference",
+          "line": 232,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/python.md",
+          "title": "Run interface reference",
+          "line": 233,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/training.md",
+          "title": "Training interface reference",
+          "line": 234,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/docs/http.md",
+          "title": "HTTP API reference",
+          "line": 235,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/cli.md#cog-build",
+          "title": "`cog build`",
+          "line": 272,
+          "status": 404,
+          "finalUrl": "https://cog.run/cli.md",
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/cli.md#cog-push",
+          "title": "`cog push`",
+          "line": 273,
+          "status": 404,
+          "finalUrl": "https://cog.run/cli.md",
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/cli.md#cog-run",
+          "title": "`cog run`",
+          "line": 274,
+          "status": 404,
+          "finalUrl": "https://cog.run/cli.md",
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/cli.md#cog-serve",
+          "title": "`cog serve`",
+          "line": 275,
+          "status": 404,
+          "finalUrl": "https://cog.run/cli.md",
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/cli.md#cog-exec",
+          "title": "`cog exec`",
+          "line": 276,
+          "status": 404,
+          "finalUrl": "https://cog.run/cli.md",
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/http.md",
+          "title": "HTTP API reference",
+          "line": 1022,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/private-package-registry.md",
+          "title": "Private registries",
+          "line": 1023,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/yaml.md",
+          "title": "`cog.yaml` reference",
+          "line": 1024,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/yaml.md",
+          "title": "`cog.yaml`",
+          "line": 1411,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/python.md",
+          "title": "`run.py`",
+          "line": 1412,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/deploy.md",
+          "title": "A guide explaining how to deploy a model.",
+          "line": 1555,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/yaml.md",
+          "title": "The reference for `cog.yaml`",
+          "line": 1556,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/python.md",
+          "title": "The reference for the Python library",
+          "line": 1557,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/examples.md",
+          "title": "examples in the Cog repository",
+          "line": 1566,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/getting-started-own-model.md",
+          "title": "A guide to help you set up your own model on Cog.",
+          "line": 1791,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/deploy.md",
+          "title": "A guide explaining how to deploy a model.",
+          "line": 1792,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/yaml.md",
+          "title": "Reference for `cog.yaml`",
+          "line": 1793,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/python.md",
+          "title": "Reference for the Python library",
+          "line": 1794,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/training.md",
+          "title": "Predictor](python.md) and [Training",
+          "line": 2227,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://cog.run/python.md",
+          "title": "arguments to the `run()` function",
+          "line": 2237,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [
+        {
+          "url": "https://deepwiki.com/replicate/cog",
+          "title": "![Ask DeepWiki](https://deepwiki.com/badge.svg)",
+          "line": 239,
+          "status": 429,
+          "problems": [
+            "http-429"
+          ]
+        }
+      ],
       "failureSamples": [
         "https://cog.run/docs/getting-started.md (http-404)",
         "https://cog.run/docs/getting-started-own-model.md (http-404)",
         "https://cog.run/docs/notebooks.md (http-404)"
       ],
       "warnings": 221,
-      "ms": 2824
+      "ms": 4766
     },
     {
       "site": "https://mastra.ai",
+      "source": "https://mastra.ai/llms.txt",
       "host": "mastra.ai",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 847,
       "checked": 847,
       "deadCount": 26,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md",
+          "title": "Chat Completions",
+          "line": 196,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-response.md",
+          "title": "Responses",
+          "line": 197,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md",
+          "title": "Retrieve a response",
+          "line": 198,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/delete-response.md",
+          "title": "Delete a response",
+          "line": 199,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/list-response-input-items.md",
+          "title": "List input items",
+          "line": 200,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-message.md",
+          "title": "Anthropic Messages",
+          "line": 201,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/count-message-tokens.md",
+          "title": "Count tokens",
+          "line": 202,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-embeddings.md",
+          "title": "Embeddings",
+          "line": 205,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-decision.md",
+          "title": "Decisions",
+          "line": 206,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-rerank.md",
+          "title": "Rerank",
+          "line": 207,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/generate-image.md",
+          "title": "Images",
+          "line": 208,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/edit-image.md",
+          "title": "Edit an image",
+          "line": 209,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-video.md",
+          "title": "Videos",
+          "line": 210,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/list-videos.md",
+          "title": "List jobs",
+          "line": 211,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-video.md",
+          "title": "Retrieve a job",
+          "line": 212,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-video-content.md",
+          "title": "Download a video",
+          "line": 213,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-speech.md",
+          "title": "Audio",
+          "line": 214,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/create-transcription.md",
+          "title": "Transcriptions",
+          "line": 215,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/list-models.md",
+          "title": "Models",
+          "line": 216,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-model.md",
+          "title": "Retrieve a model",
+          "line": 217,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-credits.md",
+          "title": "Credits",
+          "line": 218,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/list-anthropic-files.md",
+          "title": "Files",
+          "line": 219,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/upload-anthropic-file.md",
+          "title": "Upload a file",
+          "line": 220,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/get-anthropic-file.md",
+          "title": "Retrieve metadata",
+          "line": 221,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/delete-anthropic-file.md",
+          "title": "Delete a file",
+          "line": 222,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://mastra.ai/docs/mastra-platform/gateway/api/download-anthropic-file.md",
+          "title": "Download a file",
+          "line": 223,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md (http-404)",
         "https://mastra.ai/docs/mastra-platform/gateway/api/create-response.md (http-404)",
         "https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md (http-404)"
       ],
       "warnings": 15,
-      "ms": 27651
-    },
-    {
-      "site": "https://docs.pinecone.io",
-      "host": "docs.pinecone.io",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 220,
-      "checked": 220,
-      "deadCount": 14,
-      "failureSamples": [
-        "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)",
-        "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md (md-url-serves-html)",
-        "https://raw.githubusercontent.com/pinecone-io/pinecone-api/refs/heads/main/2026-10/db_data_2026-10.oas.yaml (http-503)"
-      ],
-      "warnings": 60,
-      "ms": 8959
+      "ms": 37038
     },
     {
       "site": "https://verdaccio.org",
+      "source": "https://verdaccio.org/llms.txt",
       "host": "verdaccio.org",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 57,
       "checked": 57,
       "deadCount": 9,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://www.verdaccio.org/docs/install",
+          "title": "Installation",
+          "line": 39,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/config",
+          "title": "Configuration File",
+          "line": 46,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/auth",
+          "title": "Authentication",
+          "line": 49,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/web",
+          "title": "Web Configuration",
+          "line": 50,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/best-practices",
+          "title": "Best Practices",
+          "line": 54,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/iis-server",
+          "title": "Installing on IIS server",
+          "line": 62,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/linking",
+          "title": "Linking a Remote Registry",
+          "line": 64,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/server",
+          "title": "Server Configuration",
+          "line": 72,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://www.verdaccio.org/docs/usage-adoption",
+          "title": "Usage & Adoption",
+          "line": 78,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://www.verdaccio.org/docs/install (http-404)",
         "https://www.verdaccio.org/docs/config (http-404)",
         "https://www.verdaccio.org/docs/auth (http-404)"
       ],
       "warnings": 2,
-      "ms": 4011
+      "ms": 7728
     },
     {
       "site": "https://console.groq.com",
+      "source": "https://console.groq.com/llms.txt",
       "host": "console.groq.com",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 133,
       "checked": 133,
       "deadCount": 8,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://console.groq.com/docs/coding-with-groq/recommended-models",
+          "title": "Coding With Groq: Recommended Models (tsx)",
+          "line": 20,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/coding-with-groq/most-popular",
+          "title": "Coding With Groq: Most Popular (tsx)",
+          "line": 21,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/coding-with-groq/more-tools",
+          "title": "Coding With Groq: More Tools (tsx)",
+          "line": 26,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/overview/content",
+          "title": "Overview",
+          "line": 60,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/models/featured-cards",
+          "title": "Models: Featured Cards (tsx)",
+          "line": 85,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/models/models",
+          "title": "Models: Models (tsx)",
+          "line": 86,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/integrations/button-group",
+          "title": "Integrations: Button Group (tsx)",
+          "line": 129,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://console.groq.com/docs/integrations/integration-buttons",
+          "title": "Integrations: Integration Buttons (ts)",
+          "line": 130,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://console.groq.com/docs/coding-with-groq/recommended-models (http-404)",
         "https://console.groq.com/docs/coding-with-groq/most-popular (http-404)",
         "https://console.groq.com/docs/coding-with-groq/more-tools (http-404)"
       ],
       "warnings": 1,
-      "ms": 2660
+      "ms": 16424
     },
     {
       "site": "https://bun.sh",
+      "source": "https://bun.sh/llms.txt",
       "host": "bun.sh",
       "status": "broken",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 321,
       "checked": 321,
       "deadCount": 7,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://bun.com/docs/index.md",
+          "title": "Welcome to Bun",
+          "line": 5,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/runtime/index.md",
+          "title": "Bun Runtime",
+          "line": 12,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/bundler/index.md",
+          "title": "Bundler",
+          "line": 106,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/bundler/executables.md",
+          "title": "Single-file executable",
+          "line": 113,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/bundler/bytecode.md",
+          "title": "Bytecode Caching",
+          "line": 116,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/test/index.md",
+          "title": "Test runner",
+          "line": 119,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        },
+        {
+          "url": "https://bun.com/docs/guides/index.md",
+          "title": "Guides",
+          "line": 132,
+          "status": 404,
+          "finalUrl": "https://bun.com/guides/index.md",
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://bun.com/docs/index.md (http-404)",
         "https://bun.com/docs/runtime/index.md (http-404)",
         "https://bun.com/docs/bundler/index.md (http-404)"
       ],
       "warnings": 321,
-      "ms": 5286
+      "ms": 8973
     },
     {
-      "site": "https://docs.crewai.com",
-      "host": "docs.crewai.com",
-      "status": "broken",
+      "site": "https://docs.pinecone.io",
+      "source": "https://docs.pinecone.io/llms.txt",
+      "host": "docs.pinecone.io",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
-      "totalLinks": 887,
-      "checked": 887,
-      "deadCount": 3,
-      "failureSamples": [
-        "https://docs.crewai.com/_llms/pt-br/v1-15-47.txt (fetch-error: This operation was aborted)",
-        "https://docs.crewai.com/_llms/ko/v1-15-50.txt (fetch-error: This operation was aborted)",
-        "https://docs.crewai.com/_llms/ko/v1-15-50/tab-720a6a6f.txt (fetch-error: This operation was aborted)"
+      "totalLinks": 220,
+      "checked": 220,
+      "deadCount": 2,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md",
+          "title": "pg_pinecone SQL reference",
+          "line": 176,
+          "status": 200,
+          "finalUrl": "https://github.com/pinecone-io/pg_pinecone/blob/main/docs/reference.md",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        },
+        {
+          "url": "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md",
+          "title": "pg_pinecone operator runbook",
+          "line": 177,
+          "status": 200,
+          "finalUrl": "https://github.com/pinecone-io/pg_pinecone/blob/main/docs/runbook.md",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
       ],
-      "warnings": 374,
-      "ms": 121880
+      "transientFailures": [],
+      "failureSamples": [
+        "https://docs.pinecone.io/reference/pg-pinecone/sql-reference.md (md-url-serves-html)",
+        "https://docs.pinecone.io/reference/pg-pinecone/operator-runbook.md (md-url-serves-html)"
+      ],
+      "warnings": 60,
+      "ms": 36198
     },
     {
       "site": "https://docs.together.ai",
+      "source": "https://docs.together.ai/llms.txt",
       "host": "docs.together.ai",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 434,
       "checked": 434,
-      "deadCount": 3,
+      "deadCount": 2,
+      "transientCount": 3,
+      "failures": [
+        {
+          "url": "https://docs.together.ai/python-library.md",
+          "title": "Python Library",
+          "line": 418,
+          "status": 200,
+          "finalUrl": "https://github.com/togethercomputer/together-py",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        },
+        {
+          "url": "https://docs.together.ai/typescript-library.md",
+          "title": "TypeScript Library",
+          "line": 419,
+          "status": 200,
+          "finalUrl": "https://github.com/togethercomputer/together-typescript",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
+      ],
+      "transientFailures": [
+        {
+          "url": "https://docs.together.ai/reference/jig-configuration.md",
+          "title": "Jig configuration reference",
+          "line": 90,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        },
+        {
+          "url": "https://docs.together.ai/docs/storage-accelerator.md",
+          "title": "Together Storage Accelerator",
+          "line": 157,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        },
+        {
+          "url": "https://docs.together.ai/reference/post-fine-tunes-preview.md",
+          "title": "Preview tokenized data",
+          "line": 381,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        }
+      ],
       "failureSamples": [
-        "https://docs.together.ai/docs/pydanticai.md (fetch-error: This operation was aborted)",
         "https://docs.together.ai/python-library.md (md-url-serves-html)",
         "https://docs.together.ai/typescript-library.md (md-url-serves-html)"
       ],
       "warnings": 3,
-      "ms": 26854
-    },
-    {
-      "site": "https://clerk.com",
-      "host": "clerk.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 57,
-      "checked": 57,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://github.com/clerk/clerk-sdk-csharp/blob/main/README.md (md-url-serves-html)",
-        "https://github.com/clerk/clerk-sdk-python/blob/main/README.md (md-url-serves-html)"
-      ],
-      "warnings": 8,
-      "ms": 2592
-    },
-    {
-      "site": "https://clickhouse.com",
-      "host": "clickhouse.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 38,
-      "checked": 38,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://mcp.clickhouse.cloud/clickstack (http-401)",
-        "https://clickhouse.com/docs/mcp (http-406)"
-      ],
-      "warnings": 8,
-      "ms": 6790
-    },
-    {
-      "site": "https://cursor.com",
-      "host": "cursor.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 628,
-      "checked": 628,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://docs.grok.com/api/mcp (http-406)",
-        "https://docs.grok.com/llms-full.txt (fetch-error: This operation was aborted)"
-      ],
-      "warnings": 1,
-      "ms": 53293
-    },
-    {
-      "site": "https://docs.apify.com",
-      "host": "docs.apify.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 143,
-      "checked": 143,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://raw.githubusercontent.com/apify/apify-client-rust/refs/heads/master/README.md (http-503)",
-        "https://raw.githubusercontent.com/apify/apify-client-java/refs/heads/master/README.md (http-503)"
-      ],
-      "warnings": 10,
-      "ms": 3776
+      "ms": 111252
     },
     {
       "site": "https://langchain-ai.github.io/langgraph",
+      "source": "https://langchain-ai.github.io/langgraph/llms.txt",
       "host": "langchain-ai.github.io/langgraph",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 43,
       "checked": 43,
       "deadCount": 2,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/changelog-js.md",
+          "title": "Changelog",
+          "line": 12,
+          "status": 200,
+          "finalUrl": "https://docs.langchain.com/oss/python/releases/changelog",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/changelog-py.md",
+          "title": "Changelog",
+          "line": 13,
+          "status": 200,
+          "finalUrl": "https://docs.langchain.com/oss/python/releases/changelog",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://docs.langchain.com/oss/python/langgraph/changelog-js.md (md-url-serves-html)",
         "https://docs.langchain.com/oss/python/langgraph/changelog-py.md (md-url-serves-html)"
       ],
       "warnings": 43,
-      "ms": 1597
-    },
-    {
-      "site": "https://mintlify.com/docs",
-      "host": "mintlify.com/docs",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 101,
-      "checked": 101,
-      "deadCount": 2,
-      "failureSamples": [
-        "mailto:sales@mintlify.com (fetch-error: fetch failed)",
-        "mailto:sales@mintlify.com (fetch-error: fetch failed)"
-      ],
-      "warnings": 16,
-      "ms": 4427
-    },
-    {
-      "site": "https://nuxt.com",
-      "host": "nuxt.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 465,
-      "checked": 465,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://nuxt.com/mcp (http-406)",
-        "https://nuxt.com/mcp/admin (http-401)"
-      ],
-      "warnings": 2,
-      "ms": 12837
-    },
-    {
-      "site": "https://openrouter.ai",
-      "host": "openrouter.ai",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 55,
-      "checked": 55,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://openrouter.ai/docs/mcp (http-405)",
-        "https://openrouter.ai/api/v1/benchmarks (http-401)"
-      ],
-      "warnings": 3,
-      "ms": 2168
+      "ms": 2599
     },
     {
       "site": "https://orm.drizzle.team",
+      "source": "https://orm.drizzle.team/llms.txt",
       "host": "orm.drizzle.team",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 471,
       "checked": 471,
       "deadCount": 2,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://orm.drizzle.team/docs/gotchas.md",
+          "title": "Drizzle gotchas",
+          "line": 81,
+          "status": 200,
+          "problems": [
+            "near-empty-body (77 bytes)"
+          ]
+        },
+        {
+          "url": "https://orm.drizzle.team/docs/mssql/query-utils.md",
+          "title": "Drizzle query utils",
+          "line": 284,
+          "status": 200,
+          "problems": [
+            "near-empty-body (58 bytes)"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://orm.drizzle.team/docs/gotchas.md (near-empty-body (77 bytes))",
         "https://orm.drizzle.team/docs/mssql/query-utils.md (near-empty-body (58 bytes))"
       ],
       "warnings": 27,
-      "ms": 5805
-    },
-    {
-      "site": "https://resend.com",
-      "host": "resend.com",
-      "status": "broken",
-      "note": "MCP endpoint excluded: POST-only by design, 405 on GET",
-      "ignoredCount": 1,
-      "sourceProblems": [],
-      "totalLinks": 58,
-      "checked": 58,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://raw.githubusercontent.com/resend/resend-skills/refs/heads/main/skills/email-best-practices/SKILL.md (http-503)",
-        "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)"
-      ],
-      "warnings": 21,
-      "ms": 4097
-    },
-    {
-      "site": "https://supabase.com",
-      "host": "supabase.com",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 966,
-      "checked": 966,
-      "deadCount": 2,
-      "failureSamples": [
-        "https://supabase.com/docs/guides/getting-started/features.md (http-404)",
-        "https://mcp.supabase.com/mcp (http-401)"
-      ],
-      "warnings": 2,
-      "ms": 28086
+      "ms": 9911
     },
     {
       "site": "https://vuejs.org",
+      "source": "https://vuejs.org/llms.txt",
       "host": "vuejs.org",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 94,
       "checked": 94,
       "deadCount": 2,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://vuejs.org/api.md",
+          "title": "API Reference",
+          "line": 144,
+          "status": 200,
+          "problems": [
+            "near-empty-body (20 bytes)"
+          ]
+        },
+        {
+          "url": "https://vuejs.org/tutorial.md",
+          "title": "Tutorial",
+          "line": 153,
+          "status": 200,
+          "problems": [
+            "near-empty-body (25 bytes)"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://vuejs.org/api.md (near-empty-body (20 bytes))",
         "https://vuejs.org/tutorial.md (near-empty-body (25 bytes))"
       ],
       "warnings": 94,
-      "ms": 3197
+      "ms": 2977
     },
     {
       "site": "https://wagmi.sh",
+      "source": "https://wagmi.sh/llms.txt",
       "host": "wagmi.sh",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 559,
       "checked": 559,
       "deadCount": 2,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://wagmi.sh/core/guides/testing.md",
+          "title": "Testing",
+          "line": 731,
+          "status": 200,
+          "problems": [
+            "near-empty-body (46 bytes)"
+          ]
+        },
+        {
+          "url": "https://wagmi.sh/react/guides/testing.md",
+          "title": "Testing",
+          "line": 732,
+          "status": 200,
+          "problems": [
+            "near-empty-body (47 bytes)"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://wagmi.sh/core/guides/testing.md (near-empty-body (46 bytes))",
         "https://wagmi.sh/react/guides/testing.md (near-empty-body (47 bytes))"
       ],
       "warnings": 559,
-      "ms": 4950
+      "ms": 18693
     },
     {
       "site": "https://docs.mistral.ai",
+      "source": "https://docs.mistral.ai/llms.txt",
       "host": "docs.mistral.ai",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 1004,
       "checked": 1004,
       "deadCount": 1,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://docs.mistral.ai/resources/release-notes.md",
+          "title": "Release notes",
+          "line": 479,
+          "status": 200,
+          "finalUrl": "https://docs.mistral.ai/resources/release-notes",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://docs.mistral.ai/resources/release-notes.md (md-url-serves-html)"
       ],
       "warnings": 1004,
-      "ms": 30834
+      "ms": 43658
     },
     {
-      "site": "https://docs.temporal.io",
-      "host": "docs.temporal.io",
-      "status": "broken",
+      "site": "https://resend.com",
+      "source": "https://resend.com/llms.txt",
+      "host": "resend.com",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 1,
       "sourceProblems": [],
-      "totalLinks": 149,
-      "checked": 149,
+      "totalLinks": 58,
+      "checked": 58,
       "deadCount": 1,
-      "failureSamples": [
-        "https://docs.temporal.io/api/mcp (http-405)"
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md",
+          "title": "Why are my emails going to spam?",
+          "line": 64,
+          "status": 200,
+          "finalUrl": "https://resend.com/guides/email/deliverability/why-emails-go-to-spam",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
       ],
-      "warnings": 5,
-      "ms": 2178
+      "transientFailures": [],
+      "failureSamples": [
+        "https://resend.com/docs/knowledge-base/why-are-my-emails-going-to-spam.md (md-url-serves-html)"
+      ],
+      "warnings": 21,
+      "ms": 6376
     },
     {
-      "site": "https://qdrant.tech",
-      "host": "qdrant.tech",
-      "status": "broken",
+      "site": "https://supabase.com",
+      "source": "https://supabase.com/llms.txt",
+      "host": "supabase.com",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 1,
       "sourceProblems": [],
-      "totalLinks": 108,
-      "checked": 108,
+      "totalLinks": 966,
+      "checked": 966,
       "deadCount": 1,
-      "failureSamples": [
-        "https://app.drata.com/trust/9cbbb75b-0c38-11ee-865f-029d78a187d9 (http-403)"
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://supabase.com/docs/guides/getting-started/features.md",
+          "title": "Features",
+          "line": 385,
+          "status": 404,
+          "finalUrl": "https://supabase.com/features.md",
+          "problems": [
+            "http-404"
+          ]
+        }
       ],
-      "warnings": 25,
-      "ms": 3572
-    },
-    {
-      "site": "https://remix.run",
-      "host": "remix.run",
-      "status": "broken",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 5,
-      "checked": 5,
-      "deadCount": 1,
+      "transientFailures": [],
       "failureSamples": [
-        "https://raw.githubusercontent.com/remix-run/remix/main/.agents/skills/remix/SKILL.md (http-503)"
+        "https://supabase.com/docs/guides/getting-started/features.md (http-404)"
       ],
-      "warnings": 5,
-      "ms": 1261
+      "warnings": 2,
+      "ms": 29715
     },
     {
       "site": "https://vercel.com",
+      "source": "https://vercel.com/llms.txt",
       "host": "vercel.com",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 100,
       "checked": 100,
       "deadCount": 1,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://vercel.com/solutions/marketing-sites.md",
+          "title": "Marketing sites",
+          "line": 125,
+          "status": 200,
+          "finalUrl": "https://vercel.com/for/marketing-sites",
+          "problems": [
+            "md-url-serves-html"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)"
       ],
       "warnings": 26,
-      "ms": 3288
+      "ms": 5091
     },
     {
       "site": "https://viem.sh",
+      "source": "https://viem.sh/llms.txt",
       "host": "viem.sh",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 704,
       "checked": 704,
       "deadCount": 1,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://viem.sh/index",
+          "title": "Viem · TypeScript Interface for Ethereum",
+          "line": 698,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://viem.sh/index (http-404)"
       ],
       "warnings": 705,
-      "ms": 21970
+      "ms": 41237
     },
     {
       "site": "https://www.assemblyai.com",
+      "source": "https://www.assemblyai.com/llms.txt",
       "host": "www.assemblyai.com",
-      "status": "broken",
+      "status": "minor",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 35,
       "checked": 35,
       "deadCount": 1,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://www.assemblyai.com/llms/models-previous-generation.md",
+          "title": "Previous-generation models",
+          "line": 27,
+          "status": 404,
+          "problems": [
+            "http-404"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://www.assemblyai.com/llms/models-previous-generation.md (http-404)"
       ],
       "warnings": 3,
-      "ms": 1409
+      "ms": 21106
     },
     {
       "site": "https://www.sanity.io",
+      "source": "https://www.sanity.io/llms.txt",
       "host": "www.sanity.io",
-      "status": "broken",
+      "status": "minor",
       "note": "one URL excluded: fetches fine in browsers, tool-side fetch issue under investigation",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 179,
       "checked": 179,
       "deadCount": 1,
+      "transientCount": 0,
+      "failures": [
+        {
+          "url": "https://www.sanity.io/guides",
+          "title": "Guides",
+          "line": 223,
+          "status": 410,
+          "problems": [
+            "http-410"
+          ]
+        }
+      ],
+      "transientFailures": [],
       "failureSamples": [
         "https://www.sanity.io/guides (http-410)"
       ],
       "warnings": 2,
-      "ms": 19187
+      "ms": 21833
     },
     {
       "site": "https://ai-sdk.dev",
+      "source": "https://ai-sdk.dev/llms.txt",
       "host": "ai-sdk.dev",
-      "status": "broken",
+      "status": "error",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "fetch-error: This operation was aborted"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 35003
+      "ms": 67013
     },
     {
-      "site": "https://convex.dev",
-      "host": "convex.dev",
-      "status": "pass",
+      "site": "https://cursor.com",
+      "source": "https://cursor.com/llms.txt",
+      "host": "cursor.com",
+      "status": "error",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 1,
       "sourceProblems": [],
-      "totalLinks": 40,
-      "checked": 40,
+      "totalLinks": 628,
+      "checked": 628,
       "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 54,
-      "ms": 1120
-    },
-    {
-      "site": "https://deepgram.com",
-      "host": "deepgram.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 61,
-      "checked": 61,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 60,
-      "ms": 2363
-    },
-    {
-      "site": "https://developers.cloudflare.com",
-      "host": "developers.cloudflare.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 113,
-      "checked": 113,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 1082
-    },
-    {
-      "site": "https://developers.raycast.com",
-      "host": "developers.raycast.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 121,
-      "checked": 121,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 4911
-    },
-    {
-      "site": "https://docs.anthropic.com",
-      "host": "docs.anthropic.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 1352,
-      "checked": 1352,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 420,
-      "ms": 32634
-    },
-    {
-      "site": "https://docs.datadoghq.com",
-      "host": "docs.datadoghq.com",
-      "status": "pass",
-      "note": "two nested one-link index llms.txt files excluded: valid but tiny, tripped the near-empty check",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 78,
-      "checked": 78,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 2614
-    },
-    {
-      "site": "https://docs.docker.com",
-      "host": "docs.docker.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 47,
-      "checked": 47,
-      "deadCount": 0,
+      "transientCount": 1,
+      "failures": [],
+      "transientFailures": [
+        {
+          "url": "https://docs.grok.com/llms-full.txt",
+          "title": "llms-full.txt",
+          "line": 674,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        }
+      ],
       "failureSamples": [],
       "warnings": 1,
-      "ms": 1349
+      "ms": 152932
     },
     {
-      "site": "https://docs.expo.dev",
-      "host": "docs.expo.dev",
-      "status": "pass",
+      "site": "https://docs.crewai.com",
+      "source": "https://docs.crewai.com/llms.txt",
+      "host": "docs.crewai.com",
+      "status": "error",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
-      "totalLinks": 643,
-      "checked": 643,
+      "totalLinks": 887,
+      "checked": 887,
       "deadCount": 0,
+      "transientCount": 2,
+      "failures": [],
+      "transientFailures": [
+        {
+          "url": "https://docs.crewai.com/v1.15.35/enterprise-api.en.yaml",
+          "title": "enterprise-api.en",
+          "line": 126,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        },
+        {
+          "url": "https://docs.crewai.com/_llms/en/v1-15-19/documentation.txt",
+          "title": "English / v1.15.19 / Documentation (190 pages)",
+          "line": 391,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        }
+      ],
       "failureSamples": [],
-      "warnings": 3,
-      "ms": 10062
-    },
-    {
-      "site": "https://docs.github.com",
-      "host": "docs.github.com",
-      "status": "pass",
-      "note": "3 parameterized API endpoints excluded; they 400 as bare links by design (see github/docs#45452)",
-      "ignoredCount": 3,
-      "sourceProblems": [],
-      "totalLinks": 117,
-      "checked": 117,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 1,
-      "ms": 2454
-    },
-    {
-      "site": "https://docs.litellm.ai",
-      "host": "docs.litellm.ai",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 728,
-      "checked": 728,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 17,
-      "ms": 6909
-    },
-    {
-      "site": "https://docs.livekit.io",
-      "host": "docs.livekit.io",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 23,
-      "checked": 23,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 2,
-      "ms": 5299
+      "warnings": 374,
+      "ms": 313162
     },
     {
       "site": "https://docs.perplexity.ai",
+      "source": "https://docs.perplexity.ai/llms.txt",
       "host": "docs.perplexity.ai",
-      "status": "pass",
+      "status": "error",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 235,
       "checked": 235,
       "deadCount": 0,
+      "transientCount": 1,
+      "failures": [],
+      "transientFailures": [
+        {
+          "url": "https://docs.perplexity.ai/docs/admin/signing-in.md",
+          "title": "Signing In to the API Portal",
+          "line": 88,
+          "status": null,
+          "problems": [
+            "fetch-error: This operation was aborted"
+          ]
+        }
+      ],
       "failureSamples": [],
       "warnings": 8,
-      "ms": 12990
+      "ms": 57073
     },
     {
-      "site": "https://docs.pydantic.dev",
-      "host": "docs.pydantic.dev",
+      "site": "https://clerk.com",
+      "source": "https://clerk.com/llms.txt",
+      "host": "clerk.com",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
-      "totalLinks": 91,
-      "checked": 91,
+      "totalLinks": 57,
+      "checked": 57,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
-      "warnings": 2,
-      "ms": 1714
+      "warnings": 8,
+      "ms": 7542
     },
     {
-      "site": "https://docs.railway.com",
-      "host": "docs.railway.com",
+      "site": "https://clickhouse.com",
+      "source": "https://clickhouse.com/llms.txt",
+      "host": "clickhouse.com",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 345,
-      "checked": 345,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 37,
-      "ms": 3403
-    },
-    {
-      "site": "https://elevenlabs.io/docs",
-      "host": "elevenlabs.io/docs",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 79,
-      "checked": 79,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 1,
-      "ms": 2939
-    },
-    {
-      "site": "https://grafana.com/docs",
-      "host": "grafana.com/docs",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 1,
-      "checked": 1,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 385
-    },
-    {
-      "site": "https://hono.dev",
-      "host": "hono.dev",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 98,
-      "checked": 98,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 2,
-      "ms": 1689
-    },
-    {
-      "site": "https://jazz.tools",
-      "host": "jazz.tools",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 72,
-      "checked": 72,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 2980
-    },
-    {
-      "site": "https://modelcontextprotocol.io",
-      "host": "modelcontextprotocol.io",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 367,
-      "checked": 367,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 1,
-      "ms": 5609
-    },
-    {
-      "site": "https://neon.tech",
-      "host": "neon.tech",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 210,
-      "checked": 210,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 31,
-      "ms": 5959
-    },
-    {
-      "site": "https://nextjs.org",
-      "host": "nextjs.org",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 59,
-      "checked": 59,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 52,
-      "ms": 1594
-    },
-    {
-      "site": "https://payloadcms.com",
-      "host": "payloadcms.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 4,
-      "checked": 4,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 1,
-      "ms": 477
-    },
-    {
-      "site": "https://posthog.com",
-      "host": "posthog.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 84,
-      "checked": 84,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 71,
-      "ms": 2768
-    },
-    {
-      "site": "https://react.dev",
-      "host": "react.dev",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 181,
-      "checked": 181,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 0,
-      "ms": 2135
-    },
-    {
-      "site": "https://svelte.dev",
-      "host": "svelte.dev",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 7,
-      "checked": 7,
-      "deadCount": 0,
-      "failureSamples": [],
-      "warnings": 2,
-      "ms": 392
-    },
-    {
-      "site": "https://tanstack.com",
-      "host": "tanstack.com",
-      "status": "pass",
-      "note": "",
-      "ignoredCount": 0,
+      "skippedCount": 2,
       "sourceProblems": [],
       "totalLinks": 38,
       "checked": 38,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 8,
+      "ms": 6044
+    },
+    {
+      "site": "https://convex.dev",
+      "source": "https://convex.dev/llms.txt",
+      "host": "convex.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 40,
+      "checked": 40,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 54,
+      "ms": 8545
+    },
+    {
+      "site": "https://deepgram.com",
+      "source": "https://deepgram.com/llms.txt",
+      "host": "deepgram.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 61,
+      "checked": 61,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 60,
+      "ms": 5374
+    },
+    {
+      "site": "https://developers.cloudflare.com",
+      "source": "https://developers.cloudflare.com/llms.txt",
+      "host": "developers.cloudflare.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 113,
+      "checked": 113,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 1962
+    },
+    {
+      "site": "https://developers.raycast.com",
+      "source": "https://developers.raycast.com/llms.txt",
+      "host": "developers.raycast.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 121,
+      "checked": 121,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 6919
+    },
+    {
+      "site": "https://docs.anthropic.com",
+      "source": "https://docs.anthropic.com/llms.txt",
+      "host": "docs.anthropic.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 1352,
+      "checked": 1352,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 420,
+      "ms": 50500
+    },
+    {
+      "site": "https://docs.apify.com",
+      "source": "https://docs.apify.com/llms.txt",
+      "host": "docs.apify.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 143,
+      "checked": 143,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 10,
+      "ms": 8769
+    },
+    {
+      "site": "https://docs.datadoghq.com",
+      "source": "https://docs.datadoghq.com/llms.txt",
+      "host": "docs.datadoghq.com",
+      "status": "pass",
+      "note": "two nested one-link index llms.txt files excluded: valid but tiny, tripped the near-empty check",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 78,
+      "checked": 78,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 4843
+    },
+    {
+      "site": "https://docs.docker.com",
+      "source": "https://docs.docker.com/llms.txt",
+      "host": "docs.docker.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 47,
+      "checked": 47,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 1,
+      "ms": 4234
+    },
+    {
+      "site": "https://docs.expo.dev",
+      "source": "https://docs.expo.dev/llms.txt",
+      "host": "docs.expo.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 643,
+      "checked": 643,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 3,
+      "ms": 13249
+    },
+    {
+      "site": "https://docs.github.com",
+      "source": "https://docs.github.com/llms.txt",
+      "host": "docs.github.com",
+      "status": "pass",
+      "note": "3 parameterized API endpoints excluded; they 400 as bare links by design (see github/docs#45452)",
+      "ignoredCount": 3,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 117,
+      "checked": 117,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 1,
+      "ms": 5217
+    },
+    {
+      "site": "https://docs.litellm.ai",
+      "source": "https://docs.litellm.ai/llms.txt",
+      "host": "docs.litellm.ai",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 728,
+      "checked": 728,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 17,
+      "ms": 10879
+    },
+    {
+      "site": "https://docs.livekit.io",
+      "source": "https://docs.livekit.io/llms.txt",
+      "host": "docs.livekit.io",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 23,
+      "checked": 23,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 2,
+      "ms": 6253
+    },
+    {
+      "site": "https://docs.pydantic.dev",
+      "source": "https://docs.pydantic.dev/llms.txt",
+      "host": "docs.pydantic.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 91,
+      "checked": 91,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 2,
+      "ms": 2389
+    },
+    {
+      "site": "https://docs.railway.com",
+      "source": "https://docs.railway.com/llms.txt",
+      "host": "docs.railway.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 345,
+      "checked": 345,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 37,
+      "ms": 20127
+    },
+    {
+      "site": "https://docs.stripe.com",
+      "source": "https://docs.stripe.com/llms.txt",
+      "host": "docs.stripe.com",
+      "status": "pass",
+      "note": "samples.md excluded: answers 406 to non-browser user-agents only, ambiguous",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 488,
+      "checked": 488,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 19,
+      "ms": 33796
+    },
+    {
+      "site": "https://docs.temporal.io",
+      "source": "https://docs.temporal.io/llms.txt",
+      "host": "docs.temporal.io",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 1,
+      "sourceProblems": [],
+      "totalLinks": 149,
+      "checked": 149,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 5,
+      "ms": 7056
+    },
+    {
+      "site": "https://elevenlabs.io/docs",
+      "source": "https://elevenlabs.io/docs/llms.txt",
+      "host": "elevenlabs.io/docs",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 79,
+      "checked": 79,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 1,
+      "ms": 4784
+    },
+    {
+      "site": "https://grafana.com/docs",
+      "source": "https://grafana.com/docs/llms.txt",
+      "host": "grafana.com/docs",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 1,
+      "checked": 1,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 1001
+    },
+    {
+      "site": "https://hono.dev",
+      "source": "https://hono.dev/llms.txt",
+      "host": "hono.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 98,
+      "checked": 98,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 2,
+      "ms": 2326
+    },
+    {
+      "site": "https://jazz.tools",
+      "source": "https://jazz.tools/llms.txt",
+      "host": "jazz.tools",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 72,
+      "checked": 72,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 3775
+    },
+    {
+      "site": "https://mintlify.com/docs",
+      "source": "https://mintlify.com/docs/llms.txt",
+      "host": "mintlify.com/docs",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 2,
+      "sourceProblems": [],
+      "totalLinks": 101,
+      "checked": 101,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 16,
+      "ms": 25338
+    },
+    {
+      "site": "https://modelcontextprotocol.io",
+      "source": "https://modelcontextprotocol.io/llms.txt",
+      "host": "modelcontextprotocol.io",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 367,
+      "checked": 367,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 1,
+      "ms": 8216
+    },
+    {
+      "site": "https://neon.tech",
+      "source": "https://neon.tech/llms.txt",
+      "host": "neon.tech",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 210,
+      "checked": 210,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 31,
+      "ms": 39032
+    },
+    {
+      "site": "https://nextjs.org",
+      "source": "https://nextjs.org/llms.txt",
+      "host": "nextjs.org",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 59,
+      "checked": 59,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 52,
+      "ms": 3471
+    },
+    {
+      "site": "https://nuxt.com",
+      "source": "https://nuxt.com/llms.txt",
+      "host": "nuxt.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 2,
+      "sourceProblems": [],
+      "totalLinks": 465,
+      "checked": 465,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 2,
+      "ms": 19823
+    },
+    {
+      "site": "https://openrouter.ai",
+      "source": "https://openrouter.ai/llms.txt",
+      "host": "openrouter.ai",
+      "status": "pass",
+      "note": "Authenticated REST API endpoint excluded: requires API key (401 on bare GET)",
+      "ignoredCount": 1,
+      "skippedCount": 1,
+      "sourceProblems": [],
+      "totalLinks": 55,
+      "checked": 55,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 3,
+      "ms": 3356
+    },
+    {
+      "site": "https://payloadcms.com",
+      "source": "https://payloadcms.com/llms.txt",
+      "host": "payloadcms.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 4,
+      "checked": 4,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 1,
+      "ms": 542
+    },
+    {
+      "site": "https://posthog.com",
+      "source": "https://posthog.com/llms.txt",
+      "host": "posthog.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 84,
+      "checked": 84,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 71,
+      "ms": 4998
+    },
+    {
+      "site": "https://qdrant.tech",
+      "source": "https://qdrant.tech/llms.txt",
+      "host": "qdrant.tech",
+      "status": "pass",
+      "note": "External Drata Trust Center excluded: returns 403 bot-challenge to automated fetches",
+      "ignoredCount": 1,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 108,
+      "checked": 108,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 25,
+      "ms": 5089
+    },
+    {
+      "site": "https://react.dev",
+      "source": "https://react.dev/llms.txt",
+      "host": "react.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 181,
+      "checked": 181,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 0,
+      "ms": 8499
+    },
+    {
+      "site": "https://remix.run",
+      "source": "https://remix.run/llms.txt",
+      "host": "remix.run",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 5,
+      "checked": 5,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 5,
+      "ms": 1325
+    },
+    {
+      "site": "https://svelte.dev",
+      "source": "https://svelte.dev/llms.txt",
+      "host": "svelte.dev",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 7,
+      "checked": 7,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 2,
+      "ms": 1094
+    },
+    {
+      "site": "https://tanstack.com",
+      "source": "https://tanstack.com/llms.txt",
+      "host": "tanstack.com",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 38,
+      "checked": 38,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 22,
-      "ms": 3238
+      "ms": 3408
     },
     {
       "site": "https://trpc.io",
+      "source": "https://trpc.io/llms.txt",
       "host": "trpc.io",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 92,
       "checked": 92,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 2104
+      "ms": 2909
     },
     {
       "site": "https://turbo.build",
+      "source": "https://turbo.build/llms.txt",
       "host": "turbo.build",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 111,
       "checked": 111,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 112,
-      "ms": 3668
+      "ms": 5682
     },
     {
       "site": "https://upstash.com",
+      "source": "https://upstash.com/llms.txt",
       "host": "upstash.com",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 29,
       "checked": 29,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 11,
-      "ms": 1019
+      "ms": 1487
     },
     {
       "site": "https://vite.dev",
+      "source": "https://vite.dev/llms.txt",
       "host": "vite.dev",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 43,
       "checked": 43,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 44,
-      "ms": 1419
+      "ms": 1742
     },
     {
       "site": "https://weaviate.io",
+      "source": "https://weaviate.io/llms.txt",
       "host": "weaviate.io",
       "status": "pass",
-      "note": "github.com blob links excluded: render HTML by design",
-      "ignoredCount": 1,
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 15,
       "checked": 15,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 35,
-      "ms": 1278
+      "ms": 2194
     },
     {
       "site": "https://www.prisma.io/docs",
+      "source": "https://www.prisma.io/docs/llms.txt",
       "host": "www.prisma.io/docs",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 42,
       "checked": 42,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 1,
-      "ms": 2251
+      "ms": 2934
     },
     {
       "site": "https://zod.dev",
+      "source": "https://zod.dev/llms.txt",
       "host": "zod.dev",
       "status": "pass",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [],
       "totalLinks": 333,
       "checked": 333,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 6016
+      "ms": 8114
     },
     {
       "site": "https://biomejs.dev",
+      "source": "https://biomejs.dev/llms.txt",
       "host": "biomejs.dev",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 404
+      "ms": 451
     },
     {
       "site": "https://docs.astro.build",
+      "source": "https://docs.astro.build/llms.txt",
       "host": "docs.astro.build",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 292
+      "ms": 9032
     },
     {
       "site": "https://docs.npmjs.com",
+      "source": "https://docs.npmjs.com/llms.txt",
       "host": "docs.npmjs.com",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 149
+      "ms": 758
     },
     {
       "site": "https://effect.website",
+      "source": "https://effect.website/llms.txt",
       "host": "effect.website",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 281
+      "ms": 535
     },
     {
       "site": "https://fastapi.tiangolo.com",
+      "source": "https://fastapi.tiangolo.com/llms.txt",
       "host": "fastapi.tiangolo.com",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 160
+      "ms": 331
     },
     {
       "site": "https://kubernetes.io",
+      "source": "https://kubernetes.io/llms.txt",
       "host": "kubernetes.io",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 272
+      "ms": 476
     },
     {
       "site": "https://redis.io/docs",
+      "source": "https://redis.io/docs/llms.txt",
       "host": "redis.io/docs",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 430
+      "ms": 4346
     },
     {
       "site": "https://strapi.io",
+      "source": "https://strapi.io/llms.txt",
       "host": "strapi.io",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 304
+      "ms": 634
     },
     {
       "site": "https://tailwindcss.com",
+      "source": "https://tailwindcss.com/llms.txt",
       "host": "tailwindcss.com",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 360
+      "ms": 755
     },
     {
       "site": "https://typescript-eslint.io",
+      "source": "https://typescript-eslint.io/llms.txt",
       "host": "typescript-eslint.io",
       "status": "missing",
       "note": "",
       "ignoredCount": 0,
+      "skippedCount": 0,
       "sourceProblems": [
         "http-404"
       ],
       "totalLinks": 0,
       "checked": 0,
       "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
       "failureSamples": [],
       "warnings": 0,
-      "ms": 144
+      "ms": 541
     }
   ]
 }

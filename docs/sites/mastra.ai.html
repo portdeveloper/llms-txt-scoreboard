@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mastra.ai — llms.txt scoreboard</title>
+<style>:root {
+  color-scheme: light;
+  --surface: #fcfcfb; --surface-2: #f4f3ef; --text: #0b0b0b; --secondary: #52514e; --muted: #8a897f;
+  --good: #0ca30c; --critical: #d03b3b; --warning: #b07700; --line: #e5e4df; --link: #1c5aa6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark;
+    --surface: #1a1a19; --surface-2: #242321; --text: #ffffff; --secondary: #c3c2b7; --muted: #8a897f;
+    --good: #2ec24c; --critical: #f05a5a; --warning: #fab219; --line: #33322f; --link: #7cb3f5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 74rem; padding: 2rem 1rem 4rem; background: var(--surface);
+  color: var(--text); font: 16px/1.55 system-ui, -apple-system, sans-serif; }
+h1 { font-size: 1.65rem; margin: 0 0 .35rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .7rem; }
+.sub { color: var(--secondary); margin: 0 0 1.5rem; }
+.tiles { display: flex; flex-wrap: wrap; gap: .85rem; margin: 0 0 1.4rem; }
+.tile { border: 1px solid var(--line); border-radius: 8px; padding: .65rem 1.05rem; min-width: 8rem; }
+.tile b { display: block; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--secondary); font-size: .84rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0 0 1.1rem; }
+.pill { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px;
+  padding: .3rem .8rem; font: inherit; font-size: .86rem; cursor: pointer; }
+.pill.active { background: var(--text); color: var(--surface); border-color: var(--text); }
+.search { margin-left: auto; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  border-radius: 6px; padding: .35rem .65rem; font: inherit; font-size: .88rem; min-width: 14rem; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+th, td { text-align: left; padding: .52rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--secondary); font-weight: 600; white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.status { font-weight: 600; white-space: nowrap; }
+.note { color: var(--secondary); font-size: .85rem; word-break: break-word; max-width: 30rem; }
+.report-link { font-size: .84rem; color: var(--link); white-space: nowrap; margin-left: .45rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; }
+pre { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem;
+  overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+.btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 6px;
+  padding: .42rem .85rem; font: inherit; font-size: .88rem; cursor: pointer; }
+.btn:hover { border-color: var(--secondary); }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 1.4rem; }
+.badge-pill { display: inline-block; padding: .12rem .5rem; border-radius: 4px; background: var(--surface-2);
+  border: 1px solid var(--line); font-size: .82rem; font-family: ui-monospace, monospace; }
+.fixes { list-style: none; padding: 0; margin: 0; }
+.fixes li { padding: .55rem 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+.fixes .meta { color: var(--secondary); font-size: .84rem; }
+footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--secondary); font-size: .9rem; }</style>
+</head>
+<body>
+<p class="sub"><a href="../">← Back to scoreboard</a></p>
+<h1>mastra.ai</h1>
+<p class="sub">
+  <span class="status" style="color:var(--critical)">✗&nbsp;broken</span>
+  &middot; scanned 2026-12-28
+  &middot; <a href="https://mastra.ai/llms.txt">llms.txt</a>
+  &middot; <a href="https://mastra.ai">site</a>
+</p>
+
+<div class="tiles">
+  <div class="tile"><b>847</b><span>links listed</span></div>
+  <div class="tile"><b>847</b><span>checked</span></div>
+  <div class="tile"><b style="color:var(--critical)">26</b><span>verified dead</span></div>
+  
+  
+</div>
+
+
+
+
+<div class="actions">
+  <code>npx llms-txt-check https://mastra.ai</code>
+  <button class="btn" id="copy-md" type="button">Copy Markdown issue report</button><span id="copy-status" class="note"></span>
+</div>
+
+<h2>Verified dead links (26)</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th class="num">line</th><th>url</th><th>title</th><th>problem</th></tr></thead>
+  <tbody>
+<tr>
+        <td class="num">196</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md</a></td>
+        <td class="note">Chat Completions</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">197</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-response.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-response.md</a></td>
+        <td class="note">Responses</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">198</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md</a></td>
+        <td class="note">Retrieve a response</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">199</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/delete-response.md">https://mastra.ai/docs/mastra-platform/gateway/api/delete-response.md</a></td>
+        <td class="note">Delete a response</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">200</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/list-response-input-items.md">https://mastra.ai/docs/mastra-platform/gateway/api/list-response-input-items.md</a></td>
+        <td class="note">List input items</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">201</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-message.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-message.md</a></td>
+        <td class="note">Anthropic Messages</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">202</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/count-message-tokens.md">https://mastra.ai/docs/mastra-platform/gateway/api/count-message-tokens.md</a></td>
+        <td class="note">Count tokens</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">205</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-embeddings.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-embeddings.md</a></td>
+        <td class="note">Embeddings</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">206</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-decision.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-decision.md</a></td>
+        <td class="note">Decisions</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">207</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-rerank.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-rerank.md</a></td>
+        <td class="note">Rerank</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">208</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/generate-image.md">https://mastra.ai/docs/mastra-platform/gateway/api/generate-image.md</a></td>
+        <td class="note">Images</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">209</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/edit-image.md">https://mastra.ai/docs/mastra-platform/gateway/api/edit-image.md</a></td>
+        <td class="note">Edit an image</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">210</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-video.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-video.md</a></td>
+        <td class="note">Videos</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">211</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/list-videos.md">https://mastra.ai/docs/mastra-platform/gateway/api/list-videos.md</a></td>
+        <td class="note">List jobs</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">212</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-video.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-video.md</a></td>
+        <td class="note">Retrieve a job</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">213</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-video-content.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-video-content.md</a></td>
+        <td class="note">Download a video</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">214</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-speech.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-speech.md</a></td>
+        <td class="note">Audio</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">215</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/create-transcription.md">https://mastra.ai/docs/mastra-platform/gateway/api/create-transcription.md</a></td>
+        <td class="note">Transcriptions</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">216</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/list-models.md">https://mastra.ai/docs/mastra-platform/gateway/api/list-models.md</a></td>
+        <td class="note">Models</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">217</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-model.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-model.md</a></td>
+        <td class="note">Retrieve a model</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">218</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-credits.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-credits.md</a></td>
+        <td class="note">Credits</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">219</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/list-anthropic-files.md">https://mastra.ai/docs/mastra-platform/gateway/api/list-anthropic-files.md</a></td>
+        <td class="note">Files</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">220</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/upload-anthropic-file.md">https://mastra.ai/docs/mastra-platform/gateway/api/upload-anthropic-file.md</a></td>
+        <td class="note">Upload a file</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">221</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/get-anthropic-file.md">https://mastra.ai/docs/mastra-platform/gateway/api/get-anthropic-file.md</a></td>
+        <td class="note">Retrieve metadata</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">222</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/delete-anthropic-file.md">https://mastra.ai/docs/mastra-platform/gateway/api/delete-anthropic-file.md</a></td>
+        <td class="note">Delete a file</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+<tr>
+        <td class="num">223</td>
+        <td><a href="https://mastra.ai/docs/mastra-platform/gateway/api/download-anthropic-file.md">https://mastra.ai/docs/mastra-platform/gateway/api/download-anthropic-file.md</a></td>
+        <td class="note">Download a file</td>
+        <td><span class="badge-pill">http-404</span></td>
+      </tr>
+  </tbody>
+</table>
+</div>
+
+
+
+<footer>
+  <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
+  Badge JSON: <code><a href="../badges/mastra.ai.json">badges/mastra.ai.json</a></code> &middot;
+  Built by <a href="https://portdeveloper.github.io/">port</a>.</p>
+</footer>
+
+<script>
+const MD_REPORT = "Hi! Running an automated health check against `https://mastra.ai/llms.txt` on 2026-12-28 turned up **26 broken links** (out of 847 checked):\n\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-chat-completion.md` (line 196) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-response.md` (line 197) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-response.md` (line 198) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/delete-response.md` (line 199) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/list-response-input-items.md` (line 200) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-message.md` (line 201) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/count-message-tokens.md` (line 202) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-embeddings.md` (line 205) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-decision.md` (line 206) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-rerank.md` (line 207) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/generate-image.md` (line 208) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/edit-image.md` (line 209) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-video.md` (line 210) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/list-videos.md` (line 211) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-video.md` (line 212) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-video-content.md` (line 213) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-speech.md` (line 214) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/create-transcription.md` (line 215) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/list-models.md` (line 216) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-model.md` (line 217) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-credits.md` (line 218) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/list-anthropic-files.md` (line 219) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/upload-anthropic-file.md` (line 220) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/get-anthropic-file.md` (line 221) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/delete-anthropic-file.md` (line 222) — `http-404`\n- `https://mastra.ai/docs/mastra-platform/gateway/api/download-anthropic-file.md` (line 223) — `http-404`\n\n### Repro\n```bash\nnpx llms-txt-check https://mastra.ai\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/mastra.ai.html";
+document.getElementById("copy-md").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(MD_REPORT);
+  document.getElementById("copy-status").textContent = "Copied!";
+  setTimeout(() => { document.getElementById("copy-status").textContent = ""; }, 2000);
+});
+</script>
+</body>
+</html>

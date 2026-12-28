@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openrouter.ai — llms.txt scoreboard</title>
+<style>:root {
+  color-scheme: light;
+  --surface: #fcfcfb; --surface-2: #f4f3ef; --text: #0b0b0b; --secondary: #52514e; --muted: #8a897f;
+  --good: #0ca30c; --critical: #d03b3b; --warning: #b07700; --line: #e5e4df; --link: #1c5aa6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark;
+    --surface: #1a1a19; --surface-2: #242321; --text: #ffffff; --secondary: #c3c2b7; --muted: #8a897f;
+    --good: #2ec24c; --critical: #f05a5a; --warning: #fab219; --line: #33322f; --link: #7cb3f5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 74rem; padding: 2rem 1rem 4rem; background: var(--surface);
+  color: var(--text); font: 16px/1.55 system-ui, -apple-system, sans-serif; }
+h1 { font-size: 1.65rem; margin: 0 0 .35rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .7rem; }
+.sub { color: var(--secondary); margin: 0 0 1.5rem; }
+.tiles { display: flex; flex-wrap: wrap; gap: .85rem; margin: 0 0 1.4rem; }
+.tile { border: 1px solid var(--line); border-radius: 8px; padding: .65rem 1.05rem; min-width: 8rem; }
+.tile b { display: block; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--secondary); font-size: .84rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0 0 1.1rem; }
+.pill { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px;
+  padding: .3rem .8rem; font: inherit; font-size: .86rem; cursor: pointer; }
+.pill.active { background: var(--text); color: var(--surface); border-color: var(--text); }
+.search { margin-left: auto; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  border-radius: 6px; padding: .35rem .65rem; font: inherit; font-size: .88rem; min-width: 14rem; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+th, td { text-align: left; padding: .52rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--secondary); font-weight: 600; white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.status { font-weight: 600; white-space: nowrap; }
+.note { color: var(--secondary); font-size: .85rem; word-break: break-word; max-width: 30rem; }
+.report-link { font-size: .84rem; color: var(--link); white-space: nowrap; margin-left: .45rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; }
+pre { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem;
+  overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+.btn { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 6px;
+  padding: .42rem .85rem; font: inherit; font-size: .88rem; cursor: pointer; }
+.btn:hover { border-color: var(--secondary); }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 1.4rem; }
+.badge-pill { display: inline-block; padding: .12rem .5rem; border-radius: 4px; background: var(--surface-2);
+  border: 1px solid var(--line); font-size: .82rem; font-family: ui-monospace, monospace; }
+.fixes { list-style: none; padding: 0; margin: 0; }
+.fixes li { padding: .55rem 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+.fixes .meta { color: var(--secondary); font-size: .84rem; }
+footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--secondary); font-size: .9rem; }</style>
+</head>
+<body>
+<p class="sub"><a href="../">← Back to scoreboard</a></p>
+<h1>openrouter.ai</h1>
+<p class="sub">
+  <span class="status" style="color:var(--good)">✓&nbsp;passing</span>
+  &middot; scanned 2026-12-28
+  &middot; <a href="https://openrouter.ai/llms.txt">llms.txt</a>
+  &middot; <a href="https://openrouter.ai">site</a>
+</p>
+
+<div class="tiles">
+  <div class="tile"><b>55</b><span>links listed</span></div>
+  <div class="tile"><b>55</b><span>checked</span></div>
+  <div class="tile"><b style="color:var(--good)">0</b><span>verified dead</span></div>
+  <div class="tile"><b>1</b><span>skipped (mailto/MCP)</span></div>
+  <div class="tile"><b>1</b><span>ignored by note</span></div>
+</div>
+
+<p class="sub"><strong>Note:</strong> Authenticated REST API endpoint excluded: requires API key (401 on bare GET)</p>
+
+
+<div class="actions">
+  <code>npx llms-txt-check https://openrouter.ai</code>
+  
+</div>
+
+<p>All checked URLs served content with zero verified failures.</p>
+
+
+
+<footer>
+  <p>Scanned by <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> &middot;
+  Badge JSON: <code><a href="../badges/openrouter.ai.json">badges/openrouter.ai.json</a></code> &middot;
+  Built by <a href="https://portdeveloper.github.io/">port</a>.</p>
+</footer>
+
+
+</body>
+</html>

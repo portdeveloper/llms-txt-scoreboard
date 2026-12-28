@@ -1,0 +1,9 @@
+[
+  {
+    "site": "docs.github.com",
+    "date": "2026-08-11",
+    "summary": "Reported 3 bare parameterized API endpoints in llms.txt returning 400 as linked",
+    "url": "https://github.com/github/docs/issues/45452",
+    "outcome": "Triaged & documented (by design)"
+  }
+]
