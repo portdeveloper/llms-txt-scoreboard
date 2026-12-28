@@ -21,3 +21,7 @@ Open an issue or PR against `sites.json`. Criteria: a docs site people actually 
 ## Fix your row
 
 Run `npx llms-txt-check https://your-site.com` for the full failure list, or add [the GitHub Action](https://github.com/portdeveloper/llms-txt-check-action) to CI so it can't regress. The next weekly scan picks up fixes automatically, or open an issue and I'll rescan sooner.
+
+---
+
+Built by [port](https://portdeveloper.github.io/).
