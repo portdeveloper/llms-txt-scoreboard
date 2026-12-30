@@ -60,7 +60,7 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <h1>www.sanity.io</h1>
 <p class="sub">
   <span class="status" style="color:var(--warning)">△&nbsp;minor</span>
-  &middot; scanned 2026-12-28
+  &middot; scanned 2026-12-30
   &middot; <a href="https://www.sanity.io/llms.txt">llms.txt</a>
   &middot; <a href="https://www.sanity.io">site</a>
 </p>
@@ -133,7 +133,7 @@ document.getElementById("copy-ci").addEventListener("click", async () => {
   document.getElementById("copy-ci-status").textContent = "Copied!";
   setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
 });
-const MD_REPORT = "Hi! Running an automated health check against `https://www.sanity.io/llms.txt` on 2026-12-28 turned up **1 broken link** (out of 179 checked):\n\n- `https://www.sanity.io/guides` (line 223) — `http-410`\n\n### Repro\n```bash\nnpx llms-txt-check https://www.sanity.io\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/www.sanity.io.html";
+const MD_REPORT = "Hi! Running an automated health check against `https://www.sanity.io/llms.txt` on 2026-12-30 turned up **1 broken link** (out of 179 checked):\n\n- `https://www.sanity.io/guides` (line 223) — `http-410`\n\n### Repro\n```bash\nnpx llms-txt-check https://www.sanity.io\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/www.sanity.io.html";
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);
   document.getElementById("copy-status").textContent = "Copied!";

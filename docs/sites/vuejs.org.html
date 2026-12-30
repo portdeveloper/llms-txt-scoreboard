@@ -60,7 +60,7 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <h1>vuejs.org</h1>
 <p class="sub">
   <span class="status" style="color:var(--warning)">△&nbsp;minor</span>
-  &middot; scanned 2026-12-28
+  &middot; scanned 2026-12-30
   &middot; <a href="https://vuejs.org/llms.txt">llms.txt</a>
   &middot; <a href="https://vuejs.org">site</a>
 </p>
@@ -137,7 +137,7 @@ document.getElementById("copy-ci").addEventListener("click", async () => {
   document.getElementById("copy-ci-status").textContent = "Copied!";
   setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
 });
-const MD_REPORT = "Hi! Running an automated health check against `https://vuejs.org/llms.txt` on 2026-12-28 turned up **2 broken links** (out of 94 checked):\n\n- `https://vuejs.org/api.md` (line 144) — `near-empty-body (20 bytes)`\n- `https://vuejs.org/tutorial.md` (line 153) — `near-empty-body (25 bytes)`\n\n### Repro\n```bash\nnpx llms-txt-check https://vuejs.org\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/vuejs.org.html";
+const MD_REPORT = "Hi! Running an automated health check against `https://vuejs.org/llms.txt` on 2026-12-30 turned up **2 broken links** (out of 94 checked):\n\n- `https://vuejs.org/api.md` (line 144) — `near-empty-body (20 bytes)`\n- `https://vuejs.org/tutorial.md` (line 153) — `near-empty-body (25 bytes)`\n\n### Repro\n```bash\nnpx llms-txt-check https://vuejs.org\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/vuejs.org.html";
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);
   document.getElementById("copy-status").textContent = "Copied!";

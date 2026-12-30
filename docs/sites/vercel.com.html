@@ -60,7 +60,7 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <h1>vercel.com</h1>
 <p class="sub">
   <span class="status" style="color:var(--warning)">△&nbsp;minor</span>
-  &middot; scanned 2026-12-28
+  &middot; scanned 2026-12-30
   &middot; <a href="https://vercel.com/llms.txt">llms.txt</a>
   &middot; <a href="https://vercel.com">site</a>
 </p>
@@ -131,7 +131,7 @@ document.getElementById("copy-ci").addEventListener("click", async () => {
   document.getElementById("copy-ci-status").textContent = "Copied!";
   setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
 });
-const MD_REPORT = "Hi! Running an automated health check against `https://vercel.com/llms.txt` on 2026-12-28 turned up **1 broken link** (out of 100 checked):\n\n- `https://vercel.com/solutions/marketing-sites.md` → `https://vercel.com/for/marketing-sites` (line 125) — `md-url-serves-html`\n\n### Repro\n```bash\nnpx llms-txt-check https://vercel.com\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/vercel.com.html";
+const MD_REPORT = "Hi! Running an automated health check against `https://vercel.com/llms.txt` on 2026-12-30 turned up **1 broken link** (out of 100 checked):\n\n- `https://vercel.com/solutions/marketing-sites.md` → `https://vercel.com/for/marketing-sites` (line 125) — `md-url-serves-html`\n\n### Repro\n```bash\nnpx llms-txt-check https://vercel.com\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/vercel.com.html";
 document.getElementById("copy-md").addEventListener("click", async () => {
   await navigator.clipboard.writeText(MD_REPORT);
   document.getElementById("copy-status").textContent = "Copied!";

@@ -59,23 +59,23 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <body>
 <h1>llms.txt scoreboard</h1>
 <p class="sub">Weekly scan of major developer &amp; AI docs sites: does the deployed site actually serve what its <code>llms.txt</code> promises?
-Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-28 (skips <code>mailto:</code>, intentional MCP 401/405/406 endpoints, and GitHub blob viewers; retries transient errors).</p>
+Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-check</a> on 2026-12-30 (skips <code>mailto:</code>, intentional MCP 401/405/406 endpoints, and GitHub blob viewers; retries transient errors).</p>
 
 <div class="tiles">
   <div class="tile"><b>74</b><span>sites scanned</span></div>
-  <div class="tile"><b style="color:var(--good)">42</b><span>✓ passing</span></div>
-  <div class="tile"><b style="color:var(--warning)">13</b><span>△ minor (1–2, &lt;5%)</span></div>
+  <div class="tile"><b style="color:var(--good)">43</b><span>✓ passing</span></div>
+  <div class="tile"><b style="color:var(--warning)">12</b><span>△ minor (1–2, &lt;5%)</span></div>
   <div class="tile"><b style="color:var(--critical)">5</b><span>✗ broken</span></div>
   <div class="tile"><b style="color:var(--warning)">4</b><span>! scan error</span></div>
   <div class="tile"><b>10</b><span>– no llms.txt</span></div>
-  <div class="tile"><b>99</b><span>verified dead links</span></div>
+  <div class="tile"><b>98</b><span>verified dead links</span></div>
 </div>
 
 <div class="controls">
   <button class="pill active" data-filter="all" type="button">All (74)</button>
   <button class="pill" data-filter="broken" type="button">Broken (5)</button>
-  <button class="pill" data-filter="minor" type="button">Minor (13)</button>
-  <button class="pill" data-filter="pass" type="button">Passing (42)</button>
+  <button class="pill" data-filter="minor" type="button">Minor (12)</button>
+  <button class="pill" data-filter="pass" type="button">Passing (43)</button>
   <button class="pill" data-filter="error" type="button">Scan error (4)</button>
   <button class="pill" data-filter="missing" type="button">Missing (10)</button>
   <input class="search" id="search" type="search" placeholder="Filter by host…" aria-label="Filter sites by host">
@@ -189,13 +189,6 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="num">100 of 100</td>
     <td class="num"><a href="sites/vercel.com.html">1</a></td>
     <td class="note">https://vercel.com/solutions/marketing-sites.md (md-url-serves-html)</td>
-  </tr>
-<tr data-status="minor" data-host="viem.sh">
-    <td><a href="https://viem.sh">viem.sh</a><a class="report-link" href="sites/viem.sh.html">report →</a></td>
-    <td><span class="status" style="color:var(--warning)">△&nbsp;minor</span></td>
-    <td class="num">704 of 704</td>
-    <td class="num"><a href="sites/viem.sh.html">1</a></td>
-    <td class="note">https://viem.sh/index (http-404)</td>
   </tr>
 <tr data-status="minor" data-host="www.assemblyai.com">
     <td><a href="https://www.assemblyai.com">www.assemblyai.com</a><a class="report-link" href="sites/www.assemblyai.com.html">report →</a></td>
@@ -505,6 +498,13 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
     <td class="num">0</td>
     <td class="note"></td>
   </tr>
+<tr data-status="pass" data-host="viem.sh">
+    <td><a href="https://viem.sh">viem.sh</a></td>
+    <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
+    <td class="num">704 of 704</td>
+    <td class="num">0</td>
+    <td class="note"></td>
+  </tr>
 <tr data-status="pass" data-host="vite.dev">
     <td><a href="https://vite.dev">vite.dev</a></td>
     <td><span class="status" style="color:var(--good)">✓&nbsp;passing</span></td>
@@ -623,7 +623,7 @@ Checked with <a href="https://github.com/portdeveloper/llms-txt-check">llms-txt-
   </li>
   <li>
     <strong>viem.sh</strong> — Reported /index link in llms.txt returning 404
-    <span class="meta">(<a href="https://github.com/wevm/viem/issues/6055">issue/PR</a> · Issue open · 2026-12-28)</span>
+    <span class="meta">(<a href="https://github.com/wevm/viem/issues/6055">issue/PR</a> · Fixed (2026-12-29) · 2026-12-28)</span>
   </li>
   <li>
     <strong>docs.github.com</strong> — Reported 3 bare parameterized API endpoints in llms.txt returning 400 as linked

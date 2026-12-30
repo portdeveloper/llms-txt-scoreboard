@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-28T20:36:42.012Z",
+  "scannedAt": "2026-12-30T17:15:55.962Z",
   "sample": null,
   "results": [
     {
@@ -1267,37 +1267,6 @@
       "ms": 5091
     },
     {
-      "site": "https://viem.sh",
-      "source": "https://viem.sh/llms.txt",
-      "host": "viem.sh",
-      "status": "minor",
-      "note": "",
-      "ignoredCount": 0,
-      "skippedCount": 0,
-      "sourceProblems": [],
-      "totalLinks": 704,
-      "checked": 704,
-      "deadCount": 1,
-      "transientCount": 0,
-      "failures": [
-        {
-          "url": "https://viem.sh/index",
-          "title": "Viem · TypeScript Interface for Ethereum",
-          "line": 698,
-          "status": 404,
-          "problems": [
-            "http-404"
-          ]
-        }
-      ],
-      "transientFailures": [],
-      "failureSamples": [
-        "https://viem.sh/index (http-404)"
-      ],
-      "warnings": 705,
-      "ms": 41237
-    },
-    {
       "site": "https://www.assemblyai.com",
       "source": "https://www.assemblyai.com/llms.txt",
       "host": "www.assemblyai.com",
@@ -2197,6 +2166,25 @@
       "failureSamples": [],
       "warnings": 11,
       "ms": 1487
+    },
+    {
+      "site": "https://viem.sh",
+      "source": "https://viem.sh/llms.txt",
+      "host": "viem.sh",
+      "status": "pass",
+      "note": "",
+      "ignoredCount": 0,
+      "skippedCount": 0,
+      "sourceProblems": [],
+      "totalLinks": 704,
+      "checked": 704,
+      "deadCount": 0,
+      "transientCount": 0,
+      "failures": [],
+      "transientFailures": [],
+      "failureSamples": [],
+      "warnings": 705,
+      "ms": 34741
     },
     {
       "site": "https://vite.dev",

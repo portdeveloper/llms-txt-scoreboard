@@ -59,8 +59,8 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <p class="sub"><a href="../">← Back to scoreboard</a></p>
 <h1>viem.sh</h1>
 <p class="sub">
-  <span class="status" style="color:var(--warning)">△&nbsp;minor</span>
-  &middot; scanned 2026-12-28
+  <span class="status" style="color:var(--good)">✓&nbsp;passing</span>
+  &middot; scanned 2026-12-30
   &middot; <a href="https://viem.sh/llms.txt">llms.txt</a>
   &middot; <a href="https://viem.sh">site</a>
 </p>
@@ -68,7 +68,7 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 <div class="tiles">
   <div class="tile"><b>704</b><span>links listed</span></div>
   <div class="tile"><b>704</b><span>checked</span></div>
-  <div class="tile"><b style="color:var(--warning)">1</b><span>verified dead</span></div>
+  <div class="tile"><b style="color:var(--good)">0</b><span>verified dead</span></div>
   
   
 </div>
@@ -78,23 +78,10 @@ footer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--li
 
 <div class="actions">
   <code>npx llms-txt-check https://viem.sh</code>
-  <button class="btn" id="copy-md" type="button">Copy Markdown issue report</button><span id="copy-status" class="note"></span>
+  
 </div>
 
-<h2>Verified dead links (1)</h2>
-<div class="tablewrap">
-<table>
-  <thead><tr><th class="num">line</th><th>url</th><th>title</th><th>problem</th></tr></thead>
-  <tbody>
-<tr>
-        <td class="num">698</td>
-        <td><a href="https://viem.sh/index">https://viem.sh/index</a></td>
-        <td class="note">Viem · TypeScript Interface for Ethereum</td>
-        <td><span class="badge-pill">http-404</span></td>
-      </tr>
-  </tbody>
-</table>
-</div>
+<p>All checked URLs served content with zero verified failures.</p>
 
 
 
@@ -131,12 +118,7 @@ document.getElementById("copy-ci").addEventListener("click", async () => {
   document.getElementById("copy-ci-status").textContent = "Copied!";
   setTimeout(() => { document.getElementById("copy-ci-status").textContent = ""; }, 2000);
 });
-const MD_REPORT = "Hi! Running an automated health check against `https://viem.sh/llms.txt` on 2026-12-28 turned up **1 broken link** (out of 704 checked):\n\n- `https://viem.sh/index` (line 698) — `http-404`\n\n### Repro\n```bash\nnpx llms-txt-check https://viem.sh\n```\n\nLive report: https://portdeveloper.github.io/llms-txt-scoreboard/sites/viem.sh.html";
-document.getElementById("copy-md").addEventListener("click", async () => {
-  await navigator.clipboard.writeText(MD_REPORT);
-  document.getElementById("copy-status").textContent = "Copied!";
-  setTimeout(() => { document.getElementById("copy-status").textContent = ""; }, 2000);
-});
+
 </script>
 </body>
 </html>
